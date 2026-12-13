@@ -1,0 +1,131 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Developers | OmniFinder API</title>
+  <meta name="description" content="Integrate OmniFinder into your application with one clean REST endpoint for photos, videos, and documents." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=14" />
+</head>
+<body>
+  <div class="ambient-bg" aria-hidden="true"></div>
+
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="OmniFinder Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 28 28" fill="none">
+            <rect x="2.5" y="2.5" width="23" height="23" rx="7" stroke="#0f172a" stroke-width="1.8" />
+            <circle cx="12.8" cy="12.8" r="4.6" stroke="#2563eb" stroke-width="1.8" />
+            <path d="M16.5 16.5L20.8 20.8" stroke="#0f172a" stroke-width="1.9" stroke-linecap="round" />
+          </svg>
+        </span>
+        <span class="brand-stack">
+          <span class="brand-name">OmniFinder</span>
+          <span class="brand-sub">by Neubauer Technologies</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html#modalities">What It Searches</a>
+        <a href="index.html#privacy">Privacy</a>
+        <a href="index.html#how-it-works">How It Works</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="api.html" style="color: var(--accent);">Developers</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="index.html#access" class="btn btn-primary">Get API Access</a>
+      </div>
+
+      <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" style="padding-top: 64px;">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">DEVELOPER QUICKSTART</span>
+          <h2>Plug search into your app in minutes.</h2>
+          <p>Once your folders are indexed by the lightweight installer, one simple cloud API call searches across all your photos, videos, and documents, while your original files stay on your computer.</p>
+        </div>
+
+        <div class="api-console">
+          <div class="api-toolbar">
+            <div class="api-tabs" role="tablist" aria-label="API Examples">
+              <button class="api-tab active" role="tab" aria-selected="true" data-endpoint="search">
+                <span class="method post">POST</span> Search Everything
+              </button>
+              <button class="api-tab" role="tab" aria-selected="false" data-endpoint="media">
+                <span class="method post">POST</span> Photos &amp; Videos Only
+              </button>
+              <button class="api-tab" role="tab" aria-selected="false" data-endpoint="document">
+                <span class="method post">POST</span> Documents Only
+              </button>
+            </div>
+
+            <div class="lang-switch" role="group" aria-label="Code language">
+              <button class="lang-btn active" data-lang="curl">cURL</button>
+              <button class="lang-btn" data-lang="python">Python</button>
+              <button class="lang-btn" data-lang="js">JavaScript</button>
+            </div>
+          </div>
+
+          <div class="api-panes">
+            <div class="code-pane">
+              <div class="pane-header">
+                <span class="pane-title" id="request-endpoint-label">POST https://api.omnifinder.com/search</span>
+                <button class="copy-btn" id="copy-code-btn" type="button">Copy</button>
+              </div>
+              <pre><code id="api-code-block"></code></pre>
+            </div>
+
+            <div class="response-pane">
+              <div class="pane-header">
+                <span class="pane-title">200 OK &middot; JSON Response</span>
+                <span class="latency-badge" id="response-latency">Instant match</span>
+              </div>
+              <pre><code id="api-response-block"></code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-stack">
+          <span class="brand-name">OmniFinder</span>
+          <span class="brand-sub">by Neubauer Technologies</span>
+        </span>
+        <span class="footer-sep">&middot;</span>
+        <span class="footer-note">Private Photo, Video &amp; Text Search API</span>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Overview</a>
+        <a href="index.html#privacy">Privacy</a>
+        <a href="index.html#how-it-works">How It Works</a>
+        <a href="index.html#access">Get Access</a>
+      </div>
+      <div class="footer-right">
+        <div class="footer-lang" aria-label="Language">
+          <a href="api.html" class="active">English</a>
+          <span aria-hidden="true">/</span>
+          <a href="api-de.html">Deutsch</a>
+        </div>
+        <div class="footer-copy">&copy; 2026 Neubauer Technologies.</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js?v=7"></script>
+</body>
+</html>

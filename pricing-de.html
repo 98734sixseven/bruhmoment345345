@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Preise | OmniFinder by Neubauer Technologies</title>
+  <meta name="description" content="Klare, transparente Preise für OmniFinder Personal, Team und API. Deine Originaldateien bleiben immer sicher auf deinem Rechner." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=14" />
+</head>
+<body>
+  <div class="ambient-bg" aria-hidden="true"></div>
+
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="index-de.html" class="brand" aria-label="OmniFinder Startseite">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 28 28" fill="none">
+            <rect x="2.5" y="2.5" width="23" height="23" rx="7" stroke="#0f172a" stroke-width="1.8" />
+            <circle cx="12.8" cy="12.8" r="4.6" stroke="#2563eb" stroke-width="1.8" />
+            <path d="M16.5 16.5L20.8 20.8" stroke="#0f172a" stroke-width="1.9" stroke-linecap="round" />
+          </svg>
+        </span>
+        <span class="brand-stack">
+          <span class="brand-name">OmniFinder</span>
+          <span class="brand-sub">by Neubauer Technologies</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Hauptnavigation">
+        <a href="index-de.html#modalities">Funktionen</a>
+        <a href="index-de.html#privacy">Datenschutz</a>
+        <a href="index-de.html#desktop-app">Desktop-App</a>
+        <a href="pricing-de.html" style="color: var(--accent);">Preise</a>
+        <a href="api-de.html">Entwickler</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="index-de.html#access" class="btn btn-primary">Jetzt starten</a>
+      </div>
+
+      <button class="mobile-toggle" id="mobile-toggle" aria-label="Menü öffnen" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" style="padding-top: 64px;">
+      <div class="container">
+        <div class="section-head" style="text-align: center; margin-left: auto; margin-right: auto;">
+          <span class="eyebrow">PREISE</span>
+          <h2>Einfache Preise für dich und dein Team.</h2>
+          <p>Durchsuche deine Fotos, Videos und Dokumente in Sekunden. In jedem Tarif bleiben deine Originaldateien immer privat auf deinem Rechner.</p>
+        </div>
+
+        <div class="pricing-toggle-wrap">
+          <div class="billing-switch" role="group" aria-label="Abrechnungszeitraum">
+            <button type="button" class="billing-btn active" id="bill-monthly">Monatlich</button>
+            <button type="button" class="billing-btn" id="bill-annual">Jährlich</button>
+          </div>
+          <span class="billing-save">20 % sparen bei Jahresabo</span>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- Personal -->
+          <article class="pricing-card">
+            <h3 class="pricing-tier">Personal</h3>
+            <p class="pricing-desc">Für Selbstständige, Kreative und alle, die ihr eigenes Archiv sofort finden wollen.</p>
+            <div class="pricing-price-row">
+              <span class="pricing-amount" data-monthly="19 €" data-annual="15 €">19 €</span>
+              <span class="pricing-unit">/ Monat</span>
+            </div>
+            <p class="pricing-note" data-monthly="Monatlich kündbar. Keine Bindung." data-annual="180 € jährlich abgerechnet.">Monatlich kündbar. Keine Bindung.</p>
+            <a href="index-de.html#access" class="btn btn-outline pricing-cta">Personal wählen</a>
+            <ul class="pricing-features">
+              <li><span class="pricing-check">&#10003;</span><span>1 Nutzer, bis zu 2 Windows-PCs</span></li>
+              <li><span class="pricing-check">&#10003;</span><span>Bis zu 50.000 indexierte Elemente</span></li>
+              <li><span class="pricing-check">&#10003;</span><span>Fotos, Videoszenen, PDFs, DOCX und Texte</span></li>
+              <li><span class="pricing-check">&#10003;</span><span>Unbegrenzte Suchen auf Deutsch und Englisch</span></li>
+              <li><span class="pricing-check">&#10003;</span><span>Automatische Deduplizierung über deine Geräte</span></li>
+              <li><span class="pricing-check">&#10003;</span><span>Originaldateien verlassen nie deinen PC</span></li>
+            </ul>
+          </article>
+
+          <!-- Team -->
+          <article class="pricing-card featured">
+            <span class="pricing-badge">Beliebt</span>
+            <h3 class="pricing-tier">Team</h3>
+            <p class="pricing-desc">Für Unternehmen, Agenturen und Studios mit gemeinsamen Ordnern, NAS oder SharePoint.</p>
+            <div class="pricing-price-row">
+              <span class="pricing-amount" data-monthly="14 €" data-annual="11 €">14 €</span>
+              <span class="pricing-unit">/ Nutzer / Monat</span>
+            </div>
+            <p class="pricing-note" data-monthly="Ab 5 Plätzen. Zahlung auf Rechnung &amp; SEPA möglich." data-annual="132 € pro Nutzer/Jahr (ab 5 Plätzen).">Ab 5 Plätzen. Zahlung auf Rechnung &amp; SEPA möglich.</p>
+            <a href="index-de.html#access" class="btn btn-primary pricing-cta">Team-Zugang anfragen</a>
+            <ul class="pricing-features">
+              <li><span class="pricing-check">&#10003;</span><span>Alles aus Personal, für 5 bis 100+ Arbeitsplätze</span></li>
+              <li><span class="pricing-check">&#10003;</span><span>Bis zu 250.000 gemeinsame indexierte Elemente</span></li>
+              <li><span class="pricing-check">&#10003;</span><span>Automatische Team-Deduplizierung (Ordner nur 1x indexieren)</span></li>
+              <li><span class="pricing-check">&#10003;</span><span>Funktioniert mit NAS, SharePoint und OneDrive</span></li>
+              <li><span class="pricing-check">&#10003;</span><span>Ein gemeinsamer Lizenzcode &amp; zentrale Abrechnung</span></li>
+              <li><span class="pricing-check">&#10003;</span><span>Direkter Support von Neubauer Technologies</span></li>
+            </ul>
+          </article>
+
+          <!-- API & Enterprise -->
+          <article class="pricing-card">
+            <h3 class="pricing-tier">API &amp; Enterprise</h3>
+            <p class="pricing-desc">Für Entwicklerteams mit direkter REST-API oder eigenen Kapazitätsanforderungen.</p>
+            <div class="pricing-price-row">
+              <span class="pricing-amount" data-monthly="ab 290 €" data-annual="ab 240 €">ab 290 €</span>
+              <span class="pricing-unit">/ Monat</span>
+            </div>
+            <p class="pricing-note" data-monthly="Individuell nach Volumen und SLA." data-annual="Jährliche Unternehmenslizenz.">Individuell nach Volumen und SLA.</p>
+            <a href="index-de.html#access" class="btn btn-outline pricing-cta">Kontakt aufnehmen</a>
+            <ul class="pricing-features">
+              <li><span class="pricing-check">&#10003;</span><span>Voller REST-API-Zugang (Batch-Uploads für Bilder &amp; Dokumente)</span></li>
+              <li><span class="pricing-check">&#10003;</span><span>1.000.000+ indexierte Elemente &amp; eigene Limits</span></li>
+              <li><span class="pricing-check">&#10003;</span><span>Dedizierte EU-GPU-Leistung &amp; hohe Rate-Limits</span></li>
+              <li><span class="pricing-check">&#10003;</span><span>Optional als Private-Cloud oder On-Premise</span></li>
+              <li><span class="pricing-check">&#10003;</span><span>DSGVO-AVV und persönliches Onboarding</span></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tinted">
+      <div class="container">
+        <div class="section-head" style="text-align: center; margin-left: auto; margin-right: auto;">
+          <span class="eyebrow">HÄUFIGE FRAGEN</span>
+          <h2>Alles Wichtige auf einen Blick.</h2>
+        </div>
+
+        <div class="faq-grid">
+          <div class="faq-item">
+            <h3>Verlassen meine Originaldateien jemals meinen Rechner?</h3>
+            <p>Nein. OmniFinder erstellt lokal winzige Vorschauen für Fotos und Videoszenen, berechnet daraus auf unserem Server kompakte Suchvektoren und verwirft die Vorschauen sofort wieder. Deine Originale bleiben immer bei dir.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Was passiert, wenn 20 Kollegen denselben Ordner indexieren?</h3>
+            <p>OmniFinder prüft vor dem Hochladen den Datei-Hash. Der erste PC indexiert den Ordner einmalig, alle weiteren PCs im Unternehmen übernehmen die fertigen Suchvektoren in Sekunden ohne doppelten Upload.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Was zählt als ein indexiertes Element?</h3>
+            <p>Jedes Foto und jedes Dokument zählt als 1 Element. Videos werden automatisch in relevante Szenen-Frames zerlegt, damit du direkt an die passende Sekunde im Video springen kannst.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Können Unternehmen per Rechnung oder SEPA zahlen?</h3>
+            <p>Ja. Für Team- und Enterprise-Tarife bieten wir monatliche oder jährliche Abrechnung per Rechnung (inkl. USt-IdNr. / Reverse Charge) sowie SEPA-Überweisung über Neubauer Technologies an.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-stack">
+          <span class="brand-name">OmniFinder</span>
+          <span class="brand-sub">by Neubauer Technologies</span>
+        </span>
+        <span class="footer-sep">&middot;</span>
+        <span class="footer-note">Private Foto-, Video- &amp; Textsuche als App &amp; API</span>
+      </div>
+      <div class="footer-links">
+        <a href="index-de.html">Übersicht</a>
+        <a href="pricing-de.html">Preise</a>
+        <a href="api-de.html">Entwickler</a>
+        <a href="index-de.html#access">Zugang anfragen</a>
+      </div>
+      <div class="footer-right">
+        <div class="footer-lang" aria-label="Sprache">
+          <a href="pricing.html">English</a>
+          <span aria-hidden="true">/</span>
+          <a href="pricing-de.html" class="active">Deutsch</a>
+        </div>
+        <div class="footer-copy">&copy; 2026 Neubauer Technologies.</div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const mBtn = document.getElementById('bill-monthly');
+      const aBtn = document.getElementById('bill-annual');
+      const amounts = document.querySelectorAll('.pricing-amount');
+      const notes = document.querySelectorAll('.pricing-note');
+      function setMode(mode) {
+        mBtn.classList.toggle('active', mode === 'monthly');
+        aBtn.classList.toggle('active', mode === 'annual');
+        amounts.forEach((el) => { el.textContent = el.dataset[mode]; });
+        notes.forEach((el) => { el.textContent = el.dataset[mode]; });
+      }
+      if (mBtn && aBtn) {
+        mBtn.addEventListener('click', () => setMode('monthly'));
+        aBtn.addEventListener('click', () => setMode('annual'));
+      }
+    })();
+  </script>
+  <script src="app.js?v=8"></script>
+</body>
+</html>
