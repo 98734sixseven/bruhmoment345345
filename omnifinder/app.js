@@ -557,8 +557,75 @@ const { results } = await res.json();`
     setInterval(tick, 30000);
   }
 
+  function initHeroDotMatrix() {
+    const canvas = document.getElementById('hero-dotcanvas');
+    if (!canvas) return;
+    const ctx = canvas.getContext('2d');
+    if (!ctx) return;
+
+    const frame = canvas.parentElement;
+    let w = 0;
+    let h = 0;
+    const step = 8;
+    let mx = -9999;
+    let my = -9999;
+
+    function resize() {
+      const rect = frame.getBoundingClientRect();
+      w = Math.max(1, Math.floor(rect.width));
+      h = Math.max(1, Math.floor(rect.height));
+      canvas.width = w;
+      canvas.height = h;
+    }
+
+    frame.addEventListener('pointermove', (e) => {
+      const rect = frame.getBoundingClientRect();
+      mx = e.clientX - rect.left;
+      my = e.clientY - rect.top;
+    }, { passive: true });
+    frame.addEventListener('pointerleave', () => {
+      mx = -9999;
+      my = -9999;
+    });
+    window.addEventListener('resize', resize);
+    resize();
+
+    let t = 0;
+    function draw() {
+      t += 0.025;
+      ctx.clearRect(0, 0, w, h);
+      const cols = Math.ceil(w / step);
+      const rows = Math.ceil(h / step);
+      for (let r = 0; r < rows; r++) {
+        const y = r * step + 3;
+        for (let c = 0; c < cols; c++) {
+          const x = c * step + 3;
+          const dx = x - mx;
+          const dy = y - my;
+          const dist2 = dx * dx + dy * dy;
+          let alpha = 0.08 + 0.045 * Math.sin(c * 0.28 + r * 0.19 + t);
+          let color = `rgba(255,255,255,${alpha.toFixed(3)})`;
+          let size = 1.25;
+          if (dist2 < 28000) {
+            const boost = 1 - Math.sqrt(dist2) / 167;
+            alpha = Math.min(0.75, alpha + boost * 0.58);
+            color = boost > 0.35
+              ? `rgba(240,180,252,${alpha.toFixed(3)})`
+              : `rgba(255,255,255,${alpha.toFixed(3)})`;
+            size = 1.25 + boost * 1.4;
+          }
+          ctx.fillStyle = color;
+          ctx.fillRect(x, y, size, size);
+        }
+      }
+      requestAnimationFrame(draw);
+    }
+    requestAnimationFrame(draw);
+  }
+
   document.addEventListener('DOMContentLoaded', () => {
     initFloatingNav();
+    initHeroDotMatrix();
     initHeroQA();
     initViennaClock();
     initMemoryConsole();
