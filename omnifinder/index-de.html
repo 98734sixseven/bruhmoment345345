@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=14" />
+  <link rel="stylesheet" href="styles.css?v=16" />
 </head>
 <body>
   <div class="ambient-bg" aria-hidden="true"></div>
@@ -50,10 +50,10 @@
   </header>
 
   <main>
-    <!-- Hero Section -->
+    <!-- Hero Section — Twelve Labs Inspired Centerpiece + Interactive Memory Console -->
     <section class="hero" id="top">
-      <div class="container hero-grid">
-        <div class="hero-copy">
+      <div class="container">
+        <div class="hero-center">
           <div class="pill">
             <span class="pulse-dot"></span>
             <span>Multimodale Understanding-Plattform &middot; Video &middot; Audio &middot; Bild &middot; Text</span>
@@ -65,12 +65,12 @@
           </h1>
 
           <p class="hero-subtitle">
-            Gib deinen Laufwerken, Kameras und AWS-S3-Buckets eine private Memory-Schicht. OmniFinder versteht zeitliche Momente in stundenlangen Videos, gesprochene Sätze in Audioaufnahmen, unbeschriftete Fotos und Dokumente &mdash; mit exakten Zeitstempeln für Menschen, KI-Agenten und Maschinen, während deine Originale privat bleiben.
+            Gib deinen Laufwerken, Kameras und AWS-S3-Buckets eine private Memory-Schicht. OmniFinder versteht zeitliche Momente in stundenlangen Videos, gesprochene Sätze in Audioaufnahmen, unbeschriftete Fotos und Dokumente &mdash; mit exakten Zeitstempeln und strukturiertem JSON für Menschen, KI-Agenten und Maschinen.
           </p>
 
           <div class="hero-cta">
-            <a href="#desktop-app" class="btn btn-primary btn-lg">
-              <span>OmniFinder entdecken</span>
+            <a href="#access" class="btn btn-primary btn-lg">
+              <span>OmniFinder starten</span>
               <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
                 <path d="M3.5 8h9m0 0L9 4.5M12.5 8 9 11.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
               </svg>
@@ -79,33 +79,76 @@
           </div>
 
           <div class="hero-specs" aria-label="Wichtige Vorteile">
-            <div class="spec-item">
-              <span class="spec-dot"></span>
-              <span>Temporale Videomomente</span>
-            </div>
-            <div class="spec-item">
-              <span class="spec-dot"></span>
-              <span>Audio- &amp; Sprachgedächtnis</span>
-            </div>
-            <div class="spec-item">
-              <span class="spec-dot"></span>
-              <span>Für Menschen &amp; KI-Agenten</span>
-            </div>
-            <div class="spec-item">
-              <span class="spec-dot"></span>
-              <span>Kein Upload von Originalen</span>
-            </div>
+            <div class="spec-item"><span class="spec-dot"></span><span>Temporale Videomomente</span></div>
+            <div class="spec-item"><span class="spec-dot"></span><span>Audio- &amp; Sprachgedächtnis</span></div>
+            <div class="spec-item"><span class="spec-dot"></span><span>Für Menschen &amp; KI-Agenten</span></div>
+            <div class="spec-item"><span class="spec-dot"></span><span>Kein Upload von Originalen</span></div>
           </div>
         </div>
 
-        <!-- Borderless 3D Spinning ASCII Image Stage -->
-        <div class="carousel-stage" id="carousel-stage">
-          <canvas
-            id="ascii-carousel"
-            width="720"
-            height="560"
-            aria-label="Interaktives, rotierendes 3D-ASCII-Bild mit einer Foto-Darstellung vorne und komprimierten Suchdaten auf der Rückseite"
-          ></canvas>
+        <!-- Interactive Multimodal Memory Console -->
+        <div class="memory-console" id="memory-console">
+          <div class="console-topbar">
+            <div class="console-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+            <span class="console-title">OmniFinder Multimodal Memory Console</span>
+            <span class="console-live-tag">INTERAKTIVE VORSCHAU</span>
+          </div>
+
+          <div class="console-queries" role="tablist" aria-label="Beispiel-Suchanfragen">
+            <button type="button" class="demo-query-btn active" data-scenario="video">
+              <span class="demo-query-tag">VIDEO</span>
+              <span>&bdquo;Auto überholt Krankenwagen&ldquo;</span>
+            </button>
+            <button type="button" class="demo-query-btn" data-scenario="audio">
+              <span class="demo-query-tag">AUDIO</span>
+              <span>&bdquo;Quartalsprognose Q3 Europa&ldquo;</span>
+            </button>
+            <button type="button" class="demo-query-btn" data-scenario="visual">
+              <span class="demo-query-tag">VISUELL</span>
+              <span>&bdquo;rote Katze auf Fensterbank&ldquo;</span>
+            </button>
+            <button type="button" class="demo-query-btn" data-scenario="doc">
+              <span class="demo-query-tag">DOKUMENTE</span>
+              <span>&bdquo;Klausel 4.2 Kündigungsfrist&ldquo;</span>
+            </button>
+          </div>
+
+          <div class="console-body">
+            <div class="console-visual">
+              <div class="console-query-bar">
+                <span id="mc-query-text">der Moment, in dem das Auto den Krankenwagen überholt</span>
+                <span class="console-latency" id="mc-latency">68 ms &middot; 3D-RoPE Temporal</span>
+              </div>
+
+              <div class="console-match-card">
+                <div class="match-header">
+                  <span class="match-file" id="mc-file">fleet_dashcam_04.mp4</span>
+                  <span class="match-badge" id="mc-badge">Temporaler Moment &middot; 01:14 &ndash; 01:22 &middot; 96.4%</span>
+                </div>
+                <p class="match-excerpt" id="mc-excerpt">
+                  Zeitliches 8-Frame-Bewegungsfenster in 42-Minuten-Aufnahme erkannt. Originalvideo bleibt auf deinem Laufwerk.
+                </p>
+                <div class="timeline-wrap">
+                  <div class="timeline-track">
+                    <div class="timeline-highlight" id="mc-timeline-bar" style="left:28%;width:16%;"></div>
+                  </div>
+                  <div class="timeline-labels">
+                    <span id="mc-t-start">00:00</span>
+                    <span id="mc-t-match">01:14 &ndash; 01:22</span>
+                    <span id="mc-t-end">42:10</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="console-json-pane">
+              <div class="json-pane-head">
+                <span>AGENT / API ANTWORT</span>
+                <span>POST /v1/collections/fleet/search</span>
+              </div>
+              <pre id="mc-json"></pre>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -396,7 +439,6 @@
     </div>
   </footer>
 
-  <script src="carousel.js?v=6"></script>
-  <script src="app.js?v=8"></script>
+  <script src="app.js?v=9"></script>
 </body>
 </html>
