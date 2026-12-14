@@ -1,15 +1,15 @@
 ﻿/**
- * OmniFinder — Interactive API Examples & Lightweight UI
+ * ClearFind — Interactive API Examples & Lightweight UI
  */
 (function () {
   'use strict';
 
   const API_EXAMPLES = {
     search: {
-      endpoint: 'POST https://api.omnifinder.com/search',
+      endpoint: 'POST https://api.clearfind.com/search',
       latency: '28 ms',
       code: {
-        curl: `curl -X POST https://api.omnifinder.com/search \\
+        curl: `curl -X POST https://api.clearfind.com/search \\
   -H "Content-Type: application/json" \\
   -H "X-API-Key: your_api_key" \\
   -d '{
@@ -19,7 +19,7 @@
         python: `import requests
 
 resp = requests.post(
-    "https://api.omnifinder.com/search",
+    "https://api.clearfind.com/search",
     headers={"X-API-Key": "your_api_key"},
     json={
         "query": "forklift in warehouse loading bay",
@@ -27,7 +27,7 @@ resp = requests.post(
     },
 )
 print(resp.json()["results"])`,
-        js: `const res = await fetch("https://api.omnifinder.com/search", {
+        js: `const res = await fetch("https://api.clearfind.com/search", {
   method: "POST",
   headers: {
     "Content-Type": "application/json",
@@ -64,10 +64,10 @@ const { results } = await res.json();`
 }`
     },
     media: {
-      endpoint: 'POST https://api.omnifinder.com/search',
+      endpoint: 'POST https://api.clearfind.com/search',
       latency: '24 ms',
       code: {
-        curl: `curl -X POST https://api.omnifinder.com/search \\
+        curl: `curl -X POST https://api.clearfind.com/search \\
   -H "Content-Type: application/json" \\
   -H "X-API-Key: your_api_key" \\
   -d '{
@@ -78,7 +78,7 @@ const { results } = await res.json();`
         python: `import requests
 
 resp = requests.post(
-    "https://api.omnifinder.com/search",
+    "https://api.clearfind.com/search",
     headers={"X-API-Key": "your_api_key"},
     json={
         "query": "sunset over snow mountains",
@@ -87,7 +87,7 @@ resp = requests.post(
     },
 )
 print(resp.json()["results"])`,
-        js: `const res = await fetch("https://api.omnifinder.com/search", {
+        js: `const res = await fetch("https://api.clearfind.com/search", {
   method: "POST",
   headers: {
     "Content-Type": "application/json",
@@ -120,10 +120,10 @@ const { results } = await res.json();`
 }`
     },
     document: {
-      endpoint: 'POST https://api.omnifinder.com/search',
+      endpoint: 'POST https://api.clearfind.com/search',
       latency: '19 ms',
       code: {
-        curl: `curl -X POST https://api.omnifinder.com/search \\
+        curl: `curl -X POST https://api.clearfind.com/search \\
   -H "Content-Type: application/json" \\
   -H "X-API-Key: your_api_key" \\
   -d '{
@@ -134,7 +134,7 @@ const { results } = await res.json();`
         python: `import requests
 
 resp = requests.post(
-    "https://api.omnifinder.com/search",
+    "https://api.clearfind.com/search",
     headers={"X-API-Key": "your_api_key"},
     json={
         "query": "Q4 vendor invoice renewal terms",
@@ -143,7 +143,7 @@ resp = requests.post(
     },
 )
 print(resp.json()["results"])`,
-        js: `const res = await fetch("https://api.omnifinder.com/search", {
+        js: `const res = await fetch("https://api.clearfind.com/search", {
   method: "POST",
   headers: {
     "Content-Type": "application/json",
@@ -287,8 +287,8 @@ const { results } = await res.json();`
         const email = emailInput.value.trim();
         if (!email) return;
         feedback.textContent = isDe
-          ? `Danke! Wir schicken dir die OmniFinder Desktop-App und deinen API-Schlüssel an ${email}.`
-          : `Thanks! We'll send the OmniFinder Desktop App and your API key to ${email}.`;
+          ? `Danke! Wir schicken dir die ClearFind Desktop-App und deinen API-Schlüssel an ${email}.`
+          : `Thanks! We'll send the ClearFind Desktop App and your API key to ${email}.`;
         emailInput.value = '';
       });
     }

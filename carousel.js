@@ -1,5 +1,5 @@
 ﻿/**
- * OmniFinder — Interactive 3D Spinning ASCII Image
+ * ClearFind — Interactive 3D Spinning ASCII Image
  *
  * A single true-3D slab rendered purely in crisp monospace ASCII:
  * - Front face: crisp ASCII photo representation (alpine landscape + sun)
