@@ -4,28 +4,25 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Neubauer Technologies — Angewandte KI-Software &amp; Suchinfrastruktur</title>
-  <meta name="description" content="Neubauer Technologies ist ein unabhängiges europäisches Softwareunternehmen für datenschutzfreundliche KI-Tools, multimodale Suchinfrastruktur und Entwickler-APIs." />
+  <meta name="description" content="Neubauer Technologies ist ein unabhängiges europäisches Softwarestudio für datenschutzfreundliche KI-Tools, multimodale Suchinfrastruktur und Entwickler-APIs." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=2" />
+  <link rel="stylesheet" href="styles.css?v=3" />
 </head>
 <body>
   <header class="nav">
     <div class="container nav-inner">
       <a href="index-de.html" class="brand" aria-label="Neubauer Technologies Startseite">
         <span class="brand-mark">NT</span>
-        <span class="brand-wordmark">
-          Neubauer Technologies
-          <small>Österreich · Est. 2026</small>
-        </span>
+        <span>Neubauer Technologies</span>
       </a>
 
       <nav class="nav-links" aria-label="Hauptnavigation">
-        <a href="#products">Produkte</a>
-        <a href="#engineering">Technologie</a>
+        <a href="#omnifinder">OmniFinder</a>
+        <a href="#suite">Ökosystem</a>
+        <a href="#principles">Prinzipien</a>
         <a href="#contact">Kontakt</a>
-        <a href="omnifinder/index-de.html">OmniFinder</a>
       </nav>
 
       <div class="nav-actions">
@@ -34,7 +31,7 @@
           <span aria-hidden="true">/</span>
           <a href="index-de.html" class="active">DE</a>
         </div>
-        <a href="omnifinder/index-de.html" class="btn btn-dark">Zu OmniFinder &rarr;</a>
+        <a href="omnifinder/index-de.html" class="btn btn-dark">OmniFinder &rarr;</a>
       </div>
     </div>
   </header>
@@ -42,156 +39,178 @@
   <main>
     <section class="hero">
       <div class="container">
-        <div class="hero-kicker">
+        <div class="hero-eyebrow">
           <span class="status-dot" aria-hidden="true"></span>
-          Unabhängige europäische KI-Entwicklung
-        </div>
-        <h1>Angewandte KI-Software für <em>Datenschutz, Tempo</em> und Kontrolle.</h1>
-        <p class="hero-sub">
-          Neubauer Technologies entwickelt praxisnahe Suchinfrastruktur und Local-First-Software für Teams, Kreative und Entwickler, die moderne KI nutzen möchten, ohne ihre Dateien aus der Hand zu geben.
-        </p>
-        <div class="hero-cta">
-          <a href="omnifinder/index-de.html" class="btn btn-dark btn-lg">OmniFinder entdecken &rarr;</a>
-          <a href="#products" class="btn btn-outline btn-lg">Produkte ansehen</a>
+          Unabhängiges europäisches KI-Studio
         </div>
 
-        <div class="hero-metrics">
-          <div class="metric-cell">
-            <div class="metric-label">Standort</div>
-            <div class="metric-value">Österreich, Europäische Union</div>
+        <h1>Angewandte KI-Software für <em>Datenschutz, Tempo</em> und Kontrolle.</h1>
+
+        <div class="hero-split">
+          <div class="hero-meta-list">
+            <div class="hero-meta-item">
+              <span class="hero-meta-key">Standort</span>
+              <span class="hero-meta-val">Österreich, Europäische Union</span>
+            </div>
+            <div class="hero-meta-item">
+              <span class="hero-meta-key">Fokus</span>
+              <span class="hero-meta-val">Multimodale Suche &amp; Local-First-KI</span>
+            </div>
+            <div class="hero-meta-item">
+              <span class="hero-meta-key">Hauptprodukt</span>
+              <span class="hero-meta-val">OmniFinder Desktop, API &amp; S3-Plugin</span>
+            </div>
           </div>
-          <div class="metric-cell">
-            <div class="metric-label">Schwerpunkt</div>
-            <div class="metric-value">Multimodale Suche &amp; Local-First-KI</div>
-          </div>
-          <div class="metric-cell">
-            <div class="metric-label">Hauptprodukt</div>
-            <div class="metric-value">OmniFinder Desktop, API &amp; S3-Plugin</div>
+
+          <div class="hero-lead">
+            <p>
+              Neubauer Technologies entwickelt praxisnahe Suchinfrastruktur und Local-First-Software für Teams, Kreative und Entwickler, die moderne KI nutzen möchten, ohne ihre Dateien aus der Hand zu geben.
+            </p>
+            <div class="hero-cta">
+              <a href="omnifinder/index-de.html" class="btn btn-dark btn-lg">OmniFinder entdecken &rarr;</a>
+              <a href="#principles" class="btn btn-outline btn-lg">Unsere Prinzipien</a>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="products" class="section">
+    <section id="omnifinder" class="showcase-band">
       <div class="container">
-        <div class="section-head">
+        <div class="kicker-dark">
+          <span class="status-dot" aria-hidden="true"></span>
+          01 / Flaggschiff-Produkt · Jetzt verfügbar
+        </div>
+
+        <div class="showcase-top">
           <div>
-            <div class="section-tag">01 / Produkte</div>
-            <h2>Entwickelt für echte Datei- und Suchprobleme.</h2>
+            <h2>OmniFinder.</h2>
+            <p>
+              Durchsuchen Sie Ihre gesamte Sammlung aus Fotos, Videos, Screenshots, PDFs und Office-Dokumenten per natürlicher Sprache oder exakten Suchbegriffen. Ihre Originaldateien verlassen niemals Ihre Laufwerke — nur kompakte Suchindizes werden abgefragt.
+            </p>
+            <div class="showcase-actions">
+              <a href="omnifinder/index-de.html" class="btn btn-white btn-lg">Zu OmniFinder &rarr;</a>
+              <a href="omnifinder/pricing-de.html" class="text-link-dark">Preise &nearr;</a>
+              <a href="omnifinder/api-de.html" class="text-link-dark">Entwickler-API &nearr;</a>
+            </div>
           </div>
-          <p class="section-desc">
-            Jedes Produkt ist auf schnelle GPU-Inferenz, transparente Preise und konsequenten Schutz Ihrer Daten ausgelegt.
+
+          <div class="spec-ledger">
+            <div class="spec-row">
+              <span class="spec-key">Clients</span>
+              <span class="spec-val">Windows Desktop · REST-API · S3-Plugin</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-key">Dateitypen</span>
+              <span class="spec-val">Fotos, Videos, OCR, PDF, DOCX, TXT</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-key">Datenhoheit</span>
+              <span class="spec-val">Kein Upload von Originaldateien</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-key">Infrastruktur</span>
+              <span class="spec-val">GPU-beschleunigte Suche</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="showcase-frame">
+          <img src="omnifinder/assets/desktop-app-screenshot.png?v=15" alt="OmniFinder Desktop-App bei der Suche nach cat" loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+    <section id="suite" class="section">
+      <div class="container">
+        <div class="section-eyebrow">02 / Ökosystem</div>
+        <div class="section-header">
+          <h2>Für Desktops und Cloud-Pipelines gleichermaßen.</h2>
+          <p>
+            Neben der Desktop-App entwickeln wir modulare Indexierungskomponenten für Teams mit großen Medien- und Dokumentenbeständen.
           </p>
         </div>
 
-        <article class="flagship">
-          <div>
-            <div class="badge-live">
-              <span class="status-dot" aria-hidden="true"></span>
-              Flaggschiff-Produkt · Jetzt verfügbar
-            </div>
-            <h3>OmniFinder</h3>
-            <p>
-              Durchsuchen Sie Ihre gesamte Sammlung aus Fotos, Videos, Screenshots, PDFs und Office-Dokumenten per natürlicher Sprache oder exakten Suchbegriffen. Ihre Originaldateien bleiben lokal auf Ihren Laufwerken — nur kompakte Suchindizes werden abgefragt.
-            </p>
-            <div class="pill-row">
-              <span class="pill">Windows Desktop-App</span>
-              <span class="pill">REST-Such-API</span>
-              <span class="pill">Visuell + Exakter Text</span>
-              <span class="pill">Kein Upload von Originalen</span>
-            </div>
-            <div class="flagship-actions">
-              <a href="omnifinder/index-de.html" class="btn btn-accent">Zu OmniFinder &rarr;</a>
-              <a href="omnifinder/pricing-de.html" class="btn btn-ghost-dark">Preise</a>
-              <a href="omnifinder/api-de.html" class="btn btn-ghost-dark">Entwickler-API</a>
-            </div>
-          </div>
-          <div class="flagship-media">
-            <img src="omnifinder/assets/desktop-app-screenshot.png" alt="OmniFinder Desktop-App Oberfläche" loading="lazy" />
-          </div>
-        </article>
-
-        <div class="product-grid">
-          <article class="card">
+        <div class="suite-split">
+          <article class="suite-item">
             <div>
-              <div class="card-meta">Cloud-Infrastruktur · Verfügbar</div>
+              <div class="suite-tag">Cloud-Infrastruktur · Verfügbar</div>
               <h3>OmniFinder AWS S3 + Lambda Plugin</h3>
               <p>
-                Serverless Auto-Indexierung für Amazon-S3-Buckets. Sobald ein Bild, Video oder Dokument in S3 hochgeladen wird, erstellt AWS Lambda automatisch einen kompakten Suchindex und sendet ihn an Ihre private OmniFinder-Sammlung.
+                Serverless Auto-Indexierung für Amazon-S3-Buckets. Sobald ein Bild, Video oder Dokument in S3 hochgeladen wird, erstellt AWS Lambda automatisch einen kompakten Suchindex und überträgt ihn an Ihre private Sammlung.
               </p>
             </div>
-            <a href="omnifinder/api-de.html" class="card-link">Entwickler-Doku lesen &rarr;</a>
+            <div>
+              <a href="omnifinder/api-de.html" class="text-link">Entwickler-Doku lesen &rarr;</a>
+            </div>
           </article>
 
-          <article class="card">
+          <article class="suite-item">
             <div>
-              <div class="card-meta">Forschung &amp; Entwicklung · 2026</div>
+              <div class="suite-tag">Forschung &amp; Entwicklung · 2026</div>
               <h3>Weitere Local-First-Werkzeuge</h3>
               <p>
                 Wir erweitern das Portfolio von Neubauer Technologies kontinuierlich um fokussierte Werkzeuge für schnelle Medienindexierung, private Workspace-Automatisierung und souveräne europäische Cloud-APIs.
               </p>
             </div>
-            <a href="#contact" class="card-link">Kontakt aufnehmen &rarr;</a>
+            <div>
+              <a href="#contact" class="text-link">Kontakt aufnehmen &rarr;</a>
+            </div>
           </article>
         </div>
       </div>
     </section>
 
-    <section id="engineering" class="section">
+    <section id="principles" class="section section-bordered">
       <div class="container">
-        <div class="section-head">
-          <div>
-            <div class="section-tag">02 / Prinzipien</div>
-            <h2>Klarer Fokus. Saubere Architektur.</h2>
-          </div>
-          <p class="section-desc">
-            Kein unnötiger SaaS-Ballast, kein intransparenter Datenhandel — sondern schnelle Software aus erster Hand.
+        <div class="section-eyebrow">03 / Prinzipien</div>
+        <div class="section-header">
+          <h2>Klarer Fokus. Saubere Architektur.</h2>
+          <p>
+            Kein unnötiger SaaS-Ballast und kein intransparenter Datenhandel — sondern schnelle Software aus erster Hand.
           </p>
         </div>
 
-        <div class="principles-grid">
-          <div class="card">
-            <div>
-              <div class="principle-num">01</div>
-              <h3>Datenschutz durch Architektur</h3>
-              <p>
-                Wir bauen Systeme so, dass private Medien und vertrauliche Dokumente gar nicht erst auf fremden Servern gespeichert werden müssen. Sie behalten die volle Hoheit über Ihre Dateien.
-              </p>
-            </div>
+        <div class="ledger">
+          <div class="ledger-row">
+            <span class="ledger-num">01</span>
+            <h3>Datenschutz durch Architektur</h3>
+            <p>
+              Wir bauen Systeme so, dass private Medien und vertrauliche Dokumente gar nicht erst auf fremden Servern gespeichert werden müssen. Sie behalten jederzeit die volle Hoheit über Ihre Dateien.
+            </p>
           </div>
-          <div class="card">
-            <div>
-              <div class="principle-num">02</div>
-              <h3>Hardwarenahe Geschwindigkeit</h3>
-              <p>
-                Von CUDA-beschleunigten OCR-Pipelines bis hin zu exakter Volltext- und Bildsuche optimieren wir direkt für moderne GPU-Hardware und Antwortzeiten unter einer Sekunde.
-              </p>
-            </div>
+
+          <div class="ledger-row">
+            <span class="ledger-num">02</span>
+            <h3>Hardwarenahe Geschwindigkeit</h3>
+            <p>
+              Von CUDA-beschleunigten OCR-Pipelines bis hin zu exakter Volltext- und Bildsuche optimieren wir jede Komponente direkt für moderne GPU-Hardware und Antwortzeiten unter einer Sekunde.
+            </p>
           </div>
-          <div class="card">
-            <div>
-              <div class="principle-num">03</div>
-              <h3>Europäische Unabhängigkeit</h3>
-              <p>
-                Entwickelt und betrieben in Österreich mit fairen Preisen, direktem Entwickler-Support und ohne versteckte Datenverwertung.
-              </p>
-            </div>
+
+          <div class="ledger-row">
+            <span class="ledger-num">03</span>
+            <h3>Europäische Unabhängigkeit</h3>
+            <p>
+              Entwickelt und betrieben in Österreich mit fairen Preisen, direktem Entwickler-Support und ohne versteckte Datenverwertung.
+            </p>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="contact" class="section" style="border-bottom: none;">
-      <div class="container">
-        <div class="contact-band">
-          <div>
-            <div class="section-tag">03 / Kontakt</div>
-            <h2>Interesse an OmniFinder oder einer Integration?</h2>
-            <p>
-              Ob Sie OmniFinder für Ihren Desktop testen, unsere Such-API in Ihre Software einbinden oder S3-Buckets indexieren möchten — schreiben Sie uns direkt.
-            </p>
-          </div>
-          <div class="contact-actions">
+    <section id="contact" class="closing">
+      <div class="container closing-inner">
+        <div>
+          <div class="section-eyebrow">04 / Kontakt</div>
+          <h2>Interesse an privater Suche? Sprechen wir.</h2>
+        </div>
+
+        <div class="closing-right">
+          <p>
+            Ob Sie OmniFinder für Ihren Desktop testen, unsere Such-API in Ihr Produkt einbinden oder S3-Buckets indexieren möchten — schreiben Sie uns direkt.
+          </p>
+          <div class="closing-actions">
             <a href="omnifinder/index-de.html#access" class="btn btn-dark btn-lg">Zugang anfragen &rarr;</a>
             <a href="mailto:contact@neubauertechnologies.eu" class="btn btn-outline btn-lg">contact@neubauertechnologies.eu</a>
           </div>
@@ -202,7 +221,7 @@
 
   <footer class="footer">
     <div class="container footer-inner">
-      <div>&copy; 2026 Neubauer Technologies · Österreich</div>
+      <div>&copy; 2026 Neubauer Technologies &middot; Österreich</div>
       <div class="footer-links">
         <a href="omnifinder/index-de.html">OmniFinder</a>
         <a href="omnifinder/pricing-de.html">Preise</a>
