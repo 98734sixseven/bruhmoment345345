@@ -9,8 +9,8 @@
   --line-strong: rgba(17, 18, 20, 0.18);
   --dark: #0c0d10;
   --dark-surface: #15171c;
-  --accent: #ff4d1a;
-  --accent-soft: rgba(255, 77, 26, 0.1);
+  --accent: #0f766e;
+  --accent-soft: rgba(16, 185, 129, 0.12);
   --emerald: #10b981;
   --radius: 14px;
   --radius-sm: 9px;
@@ -378,13 +378,15 @@ a {
 }
 
 .btn-accent {
-  background: var(--accent);
-  color: #fff;
-  border: 1px solid var(--accent);
+  background: #ffffff;
+  color: var(--dark);
+  border: 1px solid #ffffff;
+  font-weight: 600;
 }
 
 .btn-accent:hover {
-  background: #e63f10;
+  background: #e9eaee;
+  border-color: #e9eaee;
 }
 
 .btn-ghost-dark {
@@ -472,7 +474,7 @@ a {
 .principle-num {
   font-family: "JetBrains Mono", monospace;
   font-size: 0.78rem;
-  color: var(--accent);
+  color: var(--ink-3);
   font-weight: 600;
 }
 
