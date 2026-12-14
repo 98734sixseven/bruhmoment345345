@@ -3,98 +3,174 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>OmniFinder | The Private Memory Layer for People, Agents &amp; Machines</title>
-  <meta name="description" content="Turn dead storage into intelligence people and AI agents can act on. Temporal video moment understanding, spoken audio memory, visual and exact-document retrieval — without uploading your original files." />
+  <title>OmniFinder — The Private Memory Platform</title>
+  <meta name="description" content="Everything you film, speak, and store — turned into intelligence people and machines can act on. Temporal video moments, spoken audio memory, visual and document retrieval without raw file uploads." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=16" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=20" />
 </head>
 <body>
-  <div class="ambient-bg" aria-hidden="true"></div>
 
-  <!-- Minimal Light Navigation -->
-  <header class="navbar" id="navbar">
-    <div class="container nav-inner">
-      <a href="#top" class="brand" aria-label="OmniFinder Home">
-        <span class="brand-mark" aria-hidden="true">
-          <svg width="24" height="24" viewBox="0 0 28 28" fill="none">
-            <rect x="2.5" y="2.5" width="23" height="23" rx="7" stroke="#0f172a" stroke-width="1.8" />
-            <circle cx="12.8" cy="12.8" r="4.6" stroke="#2563eb" stroke-width="1.8" />
-            <path d="M16.5 16.5L20.8 20.8" stroke="#0f172a" stroke-width="1.9" stroke-linecap="round" />
-          </svg>
-        </span>
-        <span class="brand-stack">
-          <span class="brand-name">OmniFinder</span>
-          <span class="brand-sub">by Neubauer Technologies</span>
-        </span>
+  <!-- Floating Exploding Pill Navigation (Expands smoothly on hover or click) -->
+  <nav class="fnav-wrap" id="fnav" aria-label="Primary">
+    <div class="fnav-bar">
+      <button type="button" class="fnav-toggle" id="fnav-toggle" aria-label="Toggle Menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+
+      <a href="#top" class="fnav-brand">
+        <span class="fnav-brand-dot">OF</span>
+        <span>OmniFinder</span>
       </a>
 
-      <nav class="nav-links" aria-label="Primary">
-        <a href="#modalities">Capabilities</a>
-        <a href="#privacy">Privacy</a>
-        <a href="#how-it-works">How It Works</a>
-        <a href="#desktop-app">Desktop App</a>
-        <a href="pricing.html">Pricing</a>
-        <a href="api.html">Developers</a>
-      </nav>
-
-      <div class="nav-actions">
-        <a href="#access" class="btn btn-primary">Get Started</a>
-      </div>
-
-      <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Menu" aria-expanded="false">
-        <span></span><span></span>
-      </button>
+      <a href="#access" class="fnav-cta">Get Started</a>
     </div>
-  </header>
 
-  <main>
-    <!-- Hero Section — Twelve Labs Inspired Centerpiece + Interactive Memory Console -->
-    <section class="hero" id="top">
-      <div class="container">
-        <div class="hero-center">
-          <div class="pill">
-            <span class="pulse-dot"></span>
-            <span>Multimodal Understanding Platform &middot; Video &middot; Audio &middot; Visual &middot; Text</span>
-          </div>
-
-          <h1 class="hero-title">
-            Turn dead storage into intelligence
-            <span class="accent-text">people and agents can act on.</span>
-          </h1>
-
-          <p class="hero-subtitle">
-            Give your drives, cameras, and AWS S3 buckets a private memory layer. OmniFinder understands temporal moments across hours of video, spoken words in audio, unlabeled photos, and documents &mdash; returning exact timestamps and structured JSON for humans, AI agents, and machines while raw files stay private.
-          </p>
-
-          <div class="hero-cta">
-            <a href="#access" class="btn btn-primary btn-lg">
-              <span>Get OmniFinder</span>
-              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                <path d="M3.5 8h9m0 0L9 4.5M12.5 8 9 11.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
-              </svg>
-            </a>
-            <a href="api.html" class="btn btn-outline btn-lg">Agent &amp; Developer API</a>
-          </div>
-
-          <div class="hero-specs" aria-label="Key highlights">
-            <div class="spec-item"><span class="spec-dot"></span><span>Temporal Video Moments</span></div>
-            <div class="spec-item"><span class="spec-dot"></span><span>Audio &amp; Speech Memory</span></div>
-            <div class="spec-item"><span class="spec-dot"></span><span>Built for People &amp; AI Agents</span></div>
-            <div class="spec-item"><span class="spec-dot"></span><span>Zero Original File Uploads</span></div>
-          </div>
+    <div class="fnav-mega" id="fnav-mega">
+      <div class="fnav-body">
+        <div class="fnav-menu-col">
+          <a href="#who" class="fnav-link"><span>Creative &amp; Media</span><span class="arrow">&rarr;</span></a>
+          <a href="#who" class="fnav-link"><span>AI Agents &amp; Robotics</span><span class="arrow">&rarr;</span></a>
+          <a href="#who" class="fnav-link"><span>Enterprise &amp; S3</span><span class="arrow">&rarr;</span></a>
+          <div class="fnav-divider"></div>
+          <a href="#model" class="fnav-link"><span>Memory Console</span><span class="arrow">&rarr;</span></a>
+          <a href="#developers" class="fnav-link"><span>Desktop Client</span><span class="arrow">&rarr;</span></a>
+          <a href="pricing.html" class="fnav-link"><span>Pricing</span><span class="arrow">&rarr;</span></a>
+          <a href="api.html" class="fnav-link"><span>Developer API</span><span class="arrow">&rarr;</span></a>
         </div>
 
-        <!-- Interactive Multimodal Memory Console -->
-        <div class="memory-console" id="memory-console">
-          <div class="console-topbar">
-            <div class="console-dots" aria-hidden="true"><span></span><span></span><span></span></div>
-            <span class="console-title">OmniFinder Multimodal Memory Console</span>
-            <span class="console-live-tag">INTERACTIVE PREVIEW</span>
+        <div class="fnav-feature">
+          <div>
+            <div class="fnav-feature-top">
+              <span class="fnav-new-pill">New</span>
+              <span style="font-family:'JetBrains Mono',monospace;font-size:0.7rem;color:#888;">v1.0.27</span>
+            </div>
+            <h4>Temporal Video &amp; Speech</h4>
+            <p>Pinpoint actions across hours of footage and spoken dialogue with exact timestamps — zero raw uploads.</p>
+          </div>
+          <div class="fnav-feature-thumb">
+            <img src="assets/desktop-app-screenshot.png?v=15" alt="OmniFinder desktop preview" />
+          </div>
+          <a href="#access" class="fnav-feature-cta">Launch OmniFinder &rarr;</a>
+        </div>
+      </div>
+
+      <div class="fnav-foot">
+        <div class="fnav-foot-links">
+          <a href="../">Neubauer Technologies</a>
+          <a href="api.html">API Docs</a>
+          <a href="pricing.html">Pricing</a>
+        </div>
+        <div class="fnav-foot-links">
+          <a href="index.html" style="color:#171717;font-weight:600;">EN</a>
+          <a href="index-de.html">DE</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- Hero — Full-Bleed 40px-Rounded Cinema Frame Inside White Margin -->
+    <section class="hero-shell" id="top">
+      <div class="hero-frame">
+        <img src="assets/hero-cinema.jpg?v=1" alt="Silver car overtaking an ambulance at dusk" class="hero-bg-img" />
+        <div class="hero-dotmatrix" aria-hidden="true"></div>
+        <div class="hero-vignette" aria-hidden="true"></div>
+
+        <div class="hero-content">
+          <div class="hero-left">
+            <h1 class="hero-title">The private memory<br />platform</h1>
+            <p class="hero-subtitle">
+              Everything you film, speak, and store &mdash; turned into intelligence people and agents can act on.
+            </p>
+            <div class="hero-btn-row">
+              <a href="#access" class="btn btn-lg btn-primary">Get OmniFinder</a>
+              <a href="api.html" class="btn btn-lg btn-outline-inv">Developer API</a>
+            </div>
           </div>
 
-          <div class="console-queries" role="tablist" aria-label="Sample multimodal queries">
+          <!-- Bottom-Right Frosted Glass Live Q&A Widget -->
+          <div class="hero-qa" id="hero-qa">
+            <div class="hero-qa-prompt">
+              <span class="hero-qa-prompt-icon">&#10022;</span>
+              <span id="hqa-prompt">Find the moment the car overtakes the ambulance.</span>
+            </div>
+            <span class="hero-qa-ts" id="hqa-ts">00:01:14</span>
+            <p class="hero-qa-answer" id="hqa-answer">
+              Silver sedan merges left and <em>overtakes the ambulance</em>; 8-frame temporal match verified locally.
+            </p>
+            <div class="hero-qa-dots" aria-label="Switch live example">
+              <button type="button" class="hero-qa-dot active" data-hqa="0" aria-label="Video example"></button>
+              <button type="button" class="hero-qa-dot" data-hqa="1" aria-label="Audio example"></button>
+              <button type="button" class="hero-qa-dot" data-hqa="2" aria-label="Document example"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 1 — Use Cases (Pure White #fff, 3 Tall 24px Cards + Pink-Lavender Hover Glow) -->
+    <section class="sec-white" id="who">
+      <div class="container">
+        <div class="sec-head-center reveal">
+          <h2>Turn dead storage into live intelligence across every team.</h2>
+          <p>One private memory layer for creative archives, autonomous AI pipelines, and enterprise S3 buckets.</p>
+        </div>
+
+        <div class="usecase-grid">
+          <a href="#model" class="usecase-card reveal">
+            <div class="usecase-card-top">
+              <span class="usecase-tag">01 &middot; Understand</span>
+              <p class="usecase-hook">Find the exact 6-second shot or spoken line across terabytes of unorganized camera reels and podcasts.</p>
+            </div>
+            <div class="usecase-bottom">
+              <h3>Creative &amp; Media</h3>
+              <span class="usecase-arrow">&nearr;</span>
+            </div>
+          </a>
+
+          <a href="api.html" class="usecase-card reveal">
+            <div class="usecase-card-top">
+              <span class="usecase-tag">02 &middot; Remember</span>
+              <p class="usecase-hook">Feed sub-second temporal timestamps, speech transcripts, and visual recall straight into AI agents and machines.</p>
+            </div>
+            <div class="usecase-bottom">
+              <h3>AI Agents &amp; Robotics</h3>
+              <span class="usecase-arrow">&nearr;</span>
+            </div>
+          </a>
+
+          <a href="api.html" class="usecase-card reveal">
+            <div class="usecase-card-top">
+              <span class="usecase-tag">03 &middot; Act</span>
+              <p class="usecase-hook">Attach our serverless AWS S3 + Lambda plugin to auto-index every upload while raw files never leave your bucket.</p>
+            </div>
+            <div class="usecase-bottom">
+              <h3>Enterprise &amp; S3</h3>
+              <span class="usecase-arrow">&nearr;</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2 — Interactive Memory Console (Dark #000 -> #171717) -->
+    <section class="sec-model" id="model">
+      <div class="container">
+        <div class="sec-head-center reveal">
+          <h2>Understand, Remember, and <span class="hl-pink">Act</span> in milliseconds.</h2>
+          <p>Click any modality below to inspect how OmniFinder retrieves temporal video moments, speech audio, unlabeled photos, and exact documents.</p>
+        </div>
+
+        <div class="memory-console reveal" id="memory-console">
+          <div class="console-topbar">
+            <span class="console-meta">SAMPLE ARCHIVE &middot; 14,280 LOCAL &amp; S3 FILES</span>
+            <span class="console-meta" style="color:var(--highlight);">ZERO RAW FILE UPLOADS</span>
+          </div>
+
+          <div class="console-tabs" role="tablist">
             <button type="button" class="demo-query-btn active" data-scenario="video">
               <span class="demo-query-tag">VIDEO</span>
               <span>&ldquo;car overtakes the ambulance&rdquo;</span>
@@ -128,22 +204,20 @@
                 <p class="match-excerpt" id="mc-excerpt">
                   Matched 8-frame temporal motion window inside 42-minute recording. Raw footage remains on your drive.
                 </p>
-                <div class="timeline-wrap">
-                  <div class="timeline-track">
-                    <div class="timeline-highlight" id="mc-timeline-bar" style="left:28%;width:16%;"></div>
-                  </div>
-                  <div class="timeline-labels">
-                    <span id="mc-t-start">00:00</span>
-                    <span id="mc-t-match">01:14 &ndash; 01:22</span>
-                    <span id="mc-t-end">42:10</span>
-                  </div>
+                <div class="timeline-track">
+                  <div class="timeline-highlight" id="mc-timeline-bar" style="left:28%;width:16%;"></div>
+                </div>
+                <div class="timeline-labels">
+                  <span id="mc-t-start">00:00</span>
+                  <span id="mc-t-match">01:14 &ndash; 01:22</span>
+                  <span id="mc-t-end">42:10</span>
                 </div>
               </div>
             </div>
 
             <div class="console-json-pane">
               <div class="json-pane-head">
-                <span>AGENT / API RESPONSE</span>
+                <span>STRUCTURED AGENT OUTPUT</span>
                 <span>POST /v1/collections/fleet/search</span>
               </div>
               <pre id="mc-json"></pre>
@@ -153,256 +227,140 @@
       </div>
     </section>
 
-    <!-- Core Modalities Section -->
-    <section class="section section-tinted" id="modalities">
+    <!-- Section 3 — Desktop & Developers (Off-White #fafafa + 16:9 Rounded App Frame) -->
+    <section class="sec-dev" id="developers">
       <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">UNDERSTAND &middot; REMEMBER &middot; ACT</span>
-          <h2>One memory layer for every camera, microphone, and drive.</h2>
-          <p>Everything you record, speak, photograph, or write &mdash; turned into structured intelligence you and your AI pipelines can query in milliseconds.</p>
+        <div class="sec-head-center reveal">
+          <h2>Built for desktops today. Ready for agents tomorrow.</h2>
+          <p>Start with the native Windows client in two minutes, or wire the exact same REST API and AWS S3 plugin into your production stack.</p>
+          <div class="dev-links-bar">
+            <a href="#access" class="dev-pill">Windows Desktop App</a>
+            <a href="api.html" class="dev-pill">REST Search API</a>
+            <a href="api.html" class="dev-pill">AWS S3 + Lambda Plugin</a>
+            <a href="pricing.html" class="dev-pill">Transparent Pricing</a>
+          </div>
         </div>
 
-        <div class="cards-grid">
-          <article class="feature-card spotlight-card reveal">
-            <div>
-              <div class="card-top">
-                <span class="card-index">01 &middot; UNDERSTAND</span>
-                <span class="card-badge badge-indigo">VIDEO &amp; AUDIO</span>
-              </div>
-              <h3>Temporal Moments &amp; Speech</h3>
-              <p>Describe an action across hours of footage &mdash; like <em>&ldquo;the moment the car overtakes the ambulance&rdquo;</em> &mdash; or query any spoken phrase in video and audio recordings to jump straight to the exact timestamp.</p>
-            </div>
-            <div class="card-footer-meta">
-              <span>MP4 &middot; MOV &middot; MP3 &middot; WAV</span>
-              <span>Exact Timestamps</span>
-            </div>
-          </article>
-
-          <article class="feature-card spotlight-card reveal">
-            <div>
-              <div class="card-top">
-                <span class="card-index">02 &middot; REMEMBER</span>
-                <span class="card-badge badge-blue">MEMORY LAYER</span>
-              </div>
-              <h3>Drives, Photos &amp; S3 Buckets</h3>
-              <p>Give local folders and AWS S3 buckets a persistent, private memory. Unlabeled photos, screenshots, PDFs, and Office documents become instantly retrievable with zero manual tagging and zero raw file uploads.</p>
-            </div>
-            <div class="card-footer-meta">
-              <span>Drives &middot; S3 &middot; PDF &middot; Visual</span>
-              <span>Zero Tagging</span>
-            </div>
-          </article>
-
-          <article class="feature-card spotlight-card reveal">
-            <div>
-              <div class="card-top">
-                <span class="card-index">03 &middot; ACT</span>
-                <span class="card-badge badge-teal">HUMANS &amp; AGENTS</span>
-              </div>
-              <h3>Built for People &amp; Machines</h3>
-              <p>Open any matched clip, recording, or file in one click from the Windows desktop client &mdash; or feed structured JSON, timestamps, and excerpts directly into AI agents, robotics, and automated workflows via REST API.</p>
-            </div>
-            <div class="card-footer-meta">
-              <span>Desktop &middot; REST API &middot; Lambda</span>
-              <span>Sub-Second JSON</span>
-            </div>
-          </article>
+        <div class="app-frame reveal">
+          <img src="assets/desktop-app-screenshot.png?v=15" alt="OmniFinder desktop client searching for cat" loading="lazy" />
         </div>
       </div>
     </section>
 
-    <!-- Privacy Architecture -->
-    <section class="section" id="privacy">
+    <!-- Section 4 — Scale Bar (Pure Black #000 + Single 24px #242424 3-Col Container) -->
+    <section class="sec-scale" id="research">
       <div class="container">
-        <div class="privacy-layout">
-          <div class="privacy-copy reveal">
-            <span class="eyebrow">PRIVACY BY ARCHITECTURE</span>
-            <h2>A memory layer that never takes custody of your files.</h2>
-            <p class="section-lead">
-              Most video and AI platforms force you to hand over raw footage, audio, and confidential documents to their cloud. OmniFinder builds your intelligence layer while every original file stays right where it belongs.
-            </p>
+        <div class="sec-head-center reveal">
+          <h2>Built for real-world archives, <span class="hl-pink">at scale.</span></h2>
+          <p>Engineered on modern GPU pipelines for multi-hour videos, spoken audio, and hundreds of thousands of private files.</p>
+        </div>
 
-            <div class="privacy-list">
-              <div class="privacy-item">
-                <div class="privacy-icon" aria-hidden="true">01</div>
-                <div>
-                  <h4>Original Files Stay Put</h4>
-                  <p>Your photos, videos, and documents stay safely on your computer or internal drive. They are never copied or uploaded to our servers.</p>
-                </div>
-              </div>
-              <div class="privacy-item">
-                <div class="privacy-icon" aria-hidden="true">02</div>
-                <div>
-                  <h4>Only Compressed Search Data Syncs</h4>
-                  <p>Our lightweight installer reads your files locally and sends only tiny, compressed search summaries so our API can match your queries.</p>
-                </div>
-              </div>
-              <div class="privacy-item">
-                <div class="privacy-icon" aria-hidden="true">03</div>
-                <div>
-                  <h4>Zero Servers to Manage</h4>
-                  <p>We host and run the search API for you on our cloud, so you get instant, reliable search without maintaining any hardware.</p>
-                </div>
-              </div>
+        <div class="scale-bar reveal">
+          <div class="scale-cell">
+            <div class="scale-num">0</div>
+            <div class="scale-label">Raw files uploaded</div>
+            <p class="scale-desc">Your original photos, videos, audio tracks, and PDFs never leave your drives or S3 bucket.</p>
+          </div>
+          <div class="scale-cell">
+            <div class="scale-num">&lt;80ms</div>
+            <div class="scale-label">Sub-second recall</div>
+            <p class="scale-desc">Query temporal motion clips, spoken phrases, and exact document keywords in one call.</p>
+          </div>
+          <div class="scale-cell">
+            <div class="scale-num">4,096+</div>
+            <div class="scale-label">Moments per video</div>
+            <p class="scale-desc">Overlapping 8-frame temporal windows catch fleeting actions across multi-hour recordings.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5 — How It Works (Charcoal #1a1a1a + 3 Rounded 24px #242424 Bento Cards) -->
+    <section class="sec-how" id="how">
+      <div class="container">
+        <div class="sec-head-center reveal">
+          <h2>From dead storage to live memory in 3 steps.</h2>
+        </div>
+
+        <div class="how-grid">
+          <div class="how-card reveal">
+            <span class="how-num">01</span>
+            <div>
+              <h3>Connect Drives or S3</h3>
+              <p>Install the native Windows desktop client or attach the serverless AWS S3 + Lambda plugin to any bucket.</p>
             </div>
           </div>
-
-          <!-- Simple, Semi-Technical Visual Diagram -->
-          <div class="arch-diagram reveal" aria-label="Diagram showing original files staying on your computer while only compressed search data goes to the API">
-            <div class="boundary-box">
-              <div class="boundary-header">
-                <span class="boundary-badge">YOUR COMPUTER</span>
-                <span class="boundary-lock">FILES STAY HERE</span>
-              </div>
-
-              <div class="arch-node">
-                <div class="node-label">YOUR PHOTOS, VIDEOS &amp; DOCUMENTS</div>
-                <div class="node-sub">Original files stay safely in your folders and are never uploaded</div>
-              </div>
-
-              <div class="arch-arrow" aria-hidden="true">
-                <span>Indexed locally</span>
-              </div>
-
-              <div class="arch-node arch-node-highlight">
-                <div class="node-label">OMNIFINDER INSTALLER</div>
-                <div class="node-sub">Reads your selected folders and creates tiny, compressed search summaries</div>
-              </div>
+          <div class="how-card reveal">
+            <span class="how-num">02</span>
+            <div>
+              <h3>Distill Multimodal Memory</h3>
+              <p>Temporal video clips, speech tracks, photos, and text are indexed locally into compact vectors &mdash; originals stay put.</p>
             </div>
-
-            <div class="egress-wall" aria-hidden="true">
-              <span class="wall-line wall-line-blue"></span>
-              <span class="wall-badge wall-badge-blue">ONLY COMPRESSED SEARCH DATA &middot; 0 ORIGINAL FILES</span>
-              <span class="wall-line wall-line-blue"></span>
-            </div>
-
-            <div class="cloud-box">
-              <div class="cloud-box-header">
-                <span class="node-label">OMNIFINDER API (HOSTED BY US)</span>
-                <span class="cloud-status">READY TO QUERY</span>
-              </div>
-              <div class="node-sub">Answers plain-language searches across all your photos, videos, and text in milliseconds</div>
+          </div>
+          <div class="how-card reveal">
+            <span class="how-num">03</span>
+            <div>
+              <h3>Act Instantly</h3>
+              <p>Open matched files or jump straight to video timestamps in one click, or stream JSON results to AI agents.</p>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- How It Works (Non-Technical 3 Steps) -->
-    <section class="section section-tinted" id="how-it-works">
+    <!-- Section 6 — Privacy & Architecture (Warm Gray #f4f3f3 + 4 White 40px Cards) -->
+    <section class="sec-warm" id="enterprise">
       <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">HOW IT WORKS</span>
-          <h2>From dead storage to live intelligence in 3 steps.</h2>
-          <p>Connect your local drives or AWS S3 buckets once &mdash; and let people and AI agents query everything instantly.</p>
+        <div class="sec-head-center reveal">
+          <h2>Privacy by architecture, not by policy.</h2>
+          <p>Designed in Europe so enterprises and individuals never surrender custody of their media.</p>
         </div>
 
-        <div class="steps-grid">
-          <div class="step-card reveal">
-            <span class="step-num">01</span>
-            <h3>Connect Drives or S3 Buckets</h3>
-            <p>Install the OmniFinder Desktop App on Windows or attach our serverless AWS S3 + Lambda plugin. Select the folders or buckets you want to give a memory.</p>
+        <div class="warm-grid">
+          <div class="warm-card reveal">
+            <h3>Files Stay Local</h3>
+            <div class="warm-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="11" width="18" height="11" rx="3"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            </div>
+            <p>Raw high-res video, photos, and confidential documents remain strictly on your own drives or private S3 buckets.</p>
           </div>
 
-          <div class="step-card reveal">
-            <span class="step-num">02</span>
-            <h3>Multimodal Memory Indexing</h3>
-            <p>Temporal video clips, spoken audio tracks, photos, and documents are distilled locally into compact search indexes. Original high-res media never leaves your storage.</p>
+          <div class="warm-card reveal">
+            <h3>Temporal Motion</h3>
+            <div class="warm-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+            </div>
+            <p>3D-RoPE spatio-temporal encoding understands real movement and actions across overlapping frames.</p>
           </div>
 
-          <div class="step-card reveal">
-            <span class="step-num">03</span>
-            <h3>Act Across People &amp; Agents</h3>
-            <p>Query in plain English or German from the desktop client, or plug our REST API into AI agents and automated pipelines to retrieve exact timestamps, clips, and excerpts in milliseconds.</p>
+          <div class="warm-card reveal">
+            <h3>Spoken Audio</h3>
+            <div class="warm-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/></svg>
+            </div>
+            <p>CUDA speech transcription indexes meetings, voice memos, and video dialogue in 90+ languages with exact timestamps.</p>
+          </div>
+
+          <div class="warm-card reveal">
+            <h3>European Built</h3>
+            <div class="warm-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </div>
+            <p>Engineered and operated in Austria by Neubauer Technologies with transparent pricing and zero data monetization.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- OmniFinder Desktop App Showcase -->
-    <section class="section" id="desktop-app">
+    <!-- Section 7 — Bottom Atmospheric CTA (Pure Black #000) -->
+    <section class="sec-cta" id="access">
       <div class="container">
-        <div class="desktop-header reveal">
-          <div class="desktop-header-copy">
-            <span class="eyebrow">OMNIFINDER DESKTOP CLIENT</span>
-            <h2>Command your entire archive in milliseconds.</h2>
-            <p class="section-lead">
-              No code required to get started. The native OmniFinder desktop client puts your entire multimodal memory &mdash; photos, temporal video moments, audio speech, and documents &mdash; behind one ultra-fast interface.
-            </p>
-          </div>
-          <div class="desktop-cta">
-            <a href="#access" class="btn btn-primary btn-lg">Get the Desktop App</a>
-            <a href="api.html" class="btn btn-outline btn-lg">For Developers</a>
-          </div>
-        </div>
-
-        <!-- Full-Width Real Screenshot of the OmniFinder Desktop App -->
-        <div class="app-screenshot-frame reveal">
-          <div class="window-bar" aria-hidden="true">
-            <div class="win-left">
-              <svg width="14" height="14" viewBox="0 0 28 28" fill="none">
-                <rect x="2.5" y="2.5" width="23" height="23" rx="6" stroke="#0f172a" stroke-width="2" />
-                <circle cx="12.8" cy="12.8" r="4.6" stroke="#2563eb" stroke-width="2" />
-                <path d="M16.5 16.5L20.8 20.8" stroke="#0f172a" stroke-width="2" stroke-linecap="round" />
-              </svg>
-              <span class="win-title">OmniFinder</span>
-            </div>
-            <div class="win-controls">
-              <span class="win-ctrl" title="Minimize">
-                <svg width="10" height="10" viewBox="0 0 10 10"><path d="M1 5h8" stroke="currentColor" stroke-width="1.1"/></svg>
-              </span>
-              <span class="win-ctrl" title="Maximize">
-                <svg width="10" height="10" viewBox="0 0 10 10" fill="none"><rect x="1.5" y="1.5" width="7" height="7" rx="1" stroke="currentColor" stroke-width="1.1"/></svg>
-              </span>
-              <span class="win-ctrl win-close" title="Close">
-                <svg width="10" height="10" viewBox="0 0 10 10"><path d="M2 2l6 6M8 2L2 8" stroke="currentColor" stroke-width="1.15" stroke-linecap="round"/></svg>
-              </span>
-            </div>
-          </div>
-          <img
-            src="assets/desktop-app-screenshot.png?v=15"
-            alt="Screenshot of the OmniFinder Desktop App searching for cat across local photo archives"
-            class="app-screenshot-img"
-            loading="lazy"
-          />
-        </div>
-
-        <div class="desktop-features-strip reveal">
-          <div class="desktop-point">
-            <span class="point-check" aria-hidden="true">&#10003;</span>
-            <div>
-              <strong>Simple folder picker wizard</strong>
-              <p>Launch the app, choose the folders you want to include, and let the guided setup handle the rest.</p>
-            </div>
-          </div>
-          <div class="desktop-point">
-            <span class="point-check" aria-hidden="true">&#10003;</span>
-            <div>
-              <strong>Filter across every modality</strong>
-              <p>Switch effortlessly between Photos, Temporal Videos, Audio Speech, and Documents, and jump straight to matched files or timestamps in one click.</p>
-            </div>
-          </div>
-          <div class="desktop-point">
-            <span class="point-check" aria-hidden="true">&#10003;</span>
-            <div>
-              <strong>Powered by the exact same API</strong>
-              <p>Use the desktop app for everyday work today, and plug your team's internal apps into the API whenever you're ready.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Access / Contact CTA -->
-    <section class="section cta-section" id="access">
-      <div class="container">
-        <div class="cta-box reveal">
-          <span class="eyebrow">GET STARTED</span>
-          <h2>Ready to search your entire library?</h2>
-          <p id="cta-subtitle">Leave your work email to get the OmniFinder Desktop App and your API key.</p>
+        <div class="cta-inner reveal">
+          <h2>Give your storage a memory.</h2>
+          <p>Enter your email to receive the OmniFinder Desktop App and your private API key.</p>
           <form class="cta-form" id="cta-form">
             <input type="email" id="cta-email" placeholder="you@company.com" required aria-label="Work email" />
-            <button type="submit" class="btn btn-primary btn-lg">Request Access</button>
+            <button type="submit" class="btn btn-lg btn-primary">Request Access</button>
           </form>
           <p class="form-feedback" id="form-feedback" aria-live="polite"></p>
         </div>
@@ -410,35 +368,51 @@
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="container footer-inner">
-      <div class="footer-brand">
-        <span class="brand-stack">
-          <span class="brand-name">OmniFinder</span>
-          <span class="brand-sub">by Neubauer Technologies</span>
-        </span>
-        <span class="footer-sep">&middot;</span>
-        <span class="footer-note">The Private Multimodal Memory Layer</span>
-      </div>
-      <div class="footer-links">
-        <a href="#modalities">What It Searches</a>
-        <a href="#privacy">Privacy</a>
-        <a href="#how-it-works">How It Works</a>
-        <a href="#desktop-app">Desktop App</a>
-        <a href="pricing.html">Pricing</a>
-        <a href="api.html">Developers</a>
-      </div>
-      <div class="footer-right">
-        <div class="footer-lang" aria-label="Language">
-          <a href="index.html" class="active">English</a>
-          <span aria-hidden="true">/</span>
-          <a href="index-de.html">Deutsch</a>
+  <!-- Section 8 — Deep Footer (#0a0a0a) with Left Hairline Columns & Live Vienna Clock -->
+  <footer class="footer-tl" id="company">
+    <div class="container">
+      <div class="footer-cols">
+        <div class="footer-col">
+          <span class="footer-col-title">Platform</span>
+          <a href="#model">Memory Console</a>
+          <a href="#developers">Windows Desktop App</a>
+          <a href="api.html">REST Search API</a>
+          <a href="api.html">AWS S3 + Lambda Plugin</a>
         </div>
-        <div class="footer-copy">&copy; 2026 <a href="../" style="color:inherit;text-decoration:underline;text-underline-offset:3px;">Neubauer Technologies</a>.</div>
+        <div class="footer-col">
+          <span class="footer-col-title">Use Cases</span>
+          <a href="#who">Creative &amp; Media</a>
+          <a href="#who">AI Agents &amp; Robotics</a>
+          <a href="#who">Enterprise Archives</a>
+          <a href="#enterprise">Privacy Architecture</a>
+        </div>
+        <div class="footer-col">
+          <span class="footer-col-title">Resources</span>
+          <a href="pricing.html">Pricing</a>
+          <a href="api.html">Developer Docs</a>
+          <a href="#access">Request Access</a>
+        </div>
+        <div class="footer-col">
+          <span class="footer-col-title">Company</span>
+          <a href="../">Neubauer Technologies</a>
+          <a href="mailto:contact@neubauertechnologies.eu">contact@neubauertechnologies.eu</a>
+          <a href="index-de.html">Deutsch (DE)</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-badges">
+          <span class="ft-pill">LOCAL-FIRST</span>
+          <span class="ft-pill">0 RAW UPLOADS</span>
+          <span class="ft-pill" id="vienna-clock">VIENNA &middot; --:--</span>
+        </div>
+        <div>
+          &copy; 2026 <a href="../" style="color:#fff;text-decoration:underline;text-underline-offset:3px;">Neubauer Technologies</a> &middot; Austria
+        </div>
       </div>
     </div>
   </footer>
 
-  <script src="app.js?v=9"></script>
+  <script src="app.js?v=12"></script>
 </body>
 </html>

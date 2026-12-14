@@ -440,7 +440,127 @@ const { results } = await res.json();`
     select('video');
   }
 
+  function initFloatingNav() {
+    const fnav = document.getElementById('fnav');
+    const toggle = document.getElementById('fnav-toggle');
+    if (!fnav) return;
+
+    let closeTimer = null;
+    const setOpen = (open) => {
+      fnav.classList.toggle('is-open', open);
+      if (toggle) toggle.setAttribute('aria-expanded', String(open));
+    };
+
+    // Explode smoothly on pointer hover (desktop) AND toggle on click (touch/keyboard)
+    fnav.addEventListener('pointerenter', (e) => {
+      if (e.pointerType === 'mouse') {
+        if (closeTimer) clearTimeout(closeTimer);
+        setOpen(true);
+      }
+    });
+    fnav.addEventListener('pointerleave', (e) => {
+      if (e.pointerType === 'mouse') {
+        closeTimer = setTimeout(() => setOpen(false), 180);
+      }
+    });
+    if (toggle) {
+      toggle.addEventListener('click', (e) => {
+        e.stopPropagation();
+        setOpen(!fnav.classList.contains('is-open'));
+      });
+    }
+    fnav.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', () => setOpen(false));
+    });
+    document.addEventListener('click', (e) => {
+      if (!fnav.contains(e.target)) setOpen(false);
+    });
+  }
+
+  function initHeroQA() {
+    const box = document.getElementById('hero-qa');
+    if (!box) return;
+    const isDe = document.documentElement.lang === 'de';
+    const ITEMS = isDe
+      ? [
+          {
+            prompt: 'Finde den Moment, in dem das Auto den Krankenwagen überholt.',
+            ts: '00:01:14',
+            html: 'Silberne Limousine schert links aus und <em>überholt den Krankenwagen</em>; 8-Frame-Treffer lokal bestätigt.',
+          },
+          {
+            prompt: 'Wo haben wir über die Q3-Umsatzprognose gesprochen?',
+            ts: '00:14:08',
+            html: 'Sprach-Treffer in <code>board_sync_oct.m4a</code>: <em>„…Quartalsprognose für Q3 liegt 22 % über Plan…“</em>',
+          },
+          {
+            prompt: 'Zeig mir Klausel 4.2 zur Kündigungsfrist im NDA.',
+            ts: 'SEITE 04',
+            html: 'Exakter Dokument-Treffer in <code>Master_NDA_2026.pdf</code>: <em>30 Tage schriftliche Kündigungsfrist</em>.',
+          },
+        ]
+      : [
+          {
+            prompt: 'Find the moment the car overtakes the ambulance.',
+            ts: '00:01:14',
+            html: 'Silver sedan merges left and <em>overtakes the ambulance</em>; 8-frame temporal match verified locally.',
+          },
+          {
+            prompt: 'Where did we discuss the Q3 revenue forecast?',
+            ts: '00:14:08',
+            html: 'Speech match in <code>board_sync_oct.m4a</code>: <em>“…Q3 revenue forecast is tracking 22% ahead…”</em>',
+          },
+          {
+            prompt: 'Pull up NDA clause 4.2 on termination notice.',
+            ts: 'PAGE 04',
+            html: 'Exact lexical match in <code>Master_NDA_2026.pdf</code>: <em>30 days written termination notice</em>.',
+          },
+        ];
+
+    const pEl = document.getElementById('hqa-prompt');
+    const tEl = document.getElementById('hqa-ts');
+    const aEl = document.getElementById('hqa-answer');
+    const dots = box.querySelectorAll('.hero-qa-dot');
+    let idx = 0;
+
+    function show(i) {
+      idx = i % ITEMS.length;
+      const it = ITEMS[idx];
+      if (pEl) pEl.textContent = it.prompt;
+      if (tEl) tEl.textContent = it.ts;
+      if (aEl) aEl.innerHTML = it.html;
+      dots.forEach((d, k) => d.classList.toggle('active', k === idx));
+    }
+
+    dots.forEach((d) => {
+      d.addEventListener('click', () => show(Number(d.dataset.hqa || 0)));
+    });
+    setInterval(() => show(idx + 1), 5200);
+  }
+
+  function initViennaClock() {
+    const el = document.getElementById('vienna-clock');
+    if (!el) return;
+    const isDe = document.documentElement.lang === 'de';
+    const label = isDe ? 'WIEN' : 'VIENNA';
+    function tick() {
+      try {
+        const t = new Intl.DateTimeFormat('en-GB', {
+          timeZone: 'Europe/Vienna',
+          hour: '2-digit',
+          minute: '2-digit',
+        }).format(new Date());
+        el.textContent = `${label} · ${t} CET`;
+      } catch (_) {}
+    }
+    tick();
+    setInterval(tick, 30000);
+  }
+
   document.addEventListener('DOMContentLoaded', () => {
+    initFloatingNav();
+    initHeroQA();
+    initViennaClock();
     initMemoryConsole();
     initApiShowcase();
     initSpotlightCards();
