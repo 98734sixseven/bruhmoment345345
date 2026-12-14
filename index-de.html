@@ -1,367 +1,200 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="de">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>OmniFinder | Die intelligente Suchmaschine für deine Dateien</title>
-  <meta name="description" content="Die private Suchmaschine für Bilder, Videos und Texte. Mit einfacher Desktop-App und API. Deine Dateien bleiben immer auf deinem Rechner." />
+  <title>Neubauer Technologies — Angewandte KI-Software &amp; Suchinfrastruktur</title>
+  <meta name="description" content="Neubauer Technologies ist ein unabhängiges europäisches Softwareunternehmen für datenschutzfreundliche KI-Tools, multimodale Suchinfrastruktur und Entwickler-APIs." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=14" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=1" />
 </head>
 <body>
-  <div class="ambient-bg" aria-hidden="true"></div>
-
-  <!-- Minimal Light Navigation -->
-  <header class="navbar" id="navbar">
+  <header class="nav">
     <div class="container nav-inner">
-      <a href="#top" class="brand" aria-label="OmniFinder Startseite">
-        <span class="brand-mark" aria-hidden="true">
-          <svg width="24" height="24" viewBox="0 0 28 28" fill="none">
-            <rect x="2.5" y="2.5" width="23" height="23" rx="7" stroke="#0f172a" stroke-width="1.8" />
-            <circle cx="12.8" cy="12.8" r="4.6" stroke="#2563eb" stroke-width="1.8" />
-            <path d="M16.5 16.5L20.8 20.8" stroke="#0f172a" stroke-width="1.9" stroke-linecap="round" />
-          </svg>
-        </span>
-        <span class="brand-stack">
-          <span class="brand-name">OmniFinder</span>
-          <span class="brand-sub">by Neubauer Technologies</span>
+      <a href="index-de.html" class="brand" aria-label="Neubauer Technologies Startseite">
+        <span class="brand-mark">NT</span>
+        <span class="brand-wordmark">
+          Neubauer Technologies
+          <small>Österreich · Est. 2026</small>
         </span>
       </a>
 
       <nav class="nav-links" aria-label="Hauptnavigation">
-        <a href="#modalities">Funktionen</a>
-        <a href="#privacy">Datenschutz</a>
-        <a href="#how-it-works">Ablauf</a>
-        <a href="#desktop-app">Desktop-App</a>
-        <a href="pricing-de.html">Preise</a>
-        <a href="api-de.html">Entwickler</a>
+        <a href="#products">Produkte</a>
+        <a href="#engineering">Technologie</a>
+        <a href="#contact">Kontakt</a>
+        <a href="omnifinder/index-de.html">OmniFinder</a>
       </nav>
 
       <div class="nav-actions">
-        <a href="#access" class="btn btn-primary">Jetzt starten</a>
+        <div class="lang-switch" aria-label="Sprache">
+          <a href="index.html">EN</a>
+          <span aria-hidden="true">/</span>
+          <a href="index-de.html" class="active">DE</a>
+        </div>
+        <a href="omnifinder/index-de.html" class="btn btn-dark">Zu OmniFinder &rarr;</a>
       </div>
-
-      <button class="mobile-toggle" id="mobile-toggle" aria-label="Menü öffnen" aria-expanded="false">
-        <span></span><span></span>
-      </button>
     </div>
   </header>
 
   <main>
-    <!-- Hero Section -->
-    <section class="hero" id="top">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <div class="pill">
-            <span class="pulse-dot"></span>
-            <span>Bilder &middot; Videos &middot; Texte &middot; App &amp; API</span>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-kicker">
+          <span class="status-dot" aria-hidden="true"></span>
+          Unabhängige europäische KI-Entwicklung
+        </div>
+        <h1>Angewandte KI-Software für <em>Datenschutz, Tempo</em> und Kontrolle.</h1>
+        <p class="hero-sub">
+          Neubauer Technologies entwickelt praxisnahe Suchinfrastruktur und Local-First-Software für Teams, Kreative und Entwickler, die moderne KI nutzen möchten, ohne ihre Dateien aus der Hand zu geben.
+        </p>
+        <div class="hero-cta">
+          <a href="omnifinder/index-de.html" class="btn btn-dark btn-lg">OmniFinder entdecken &rarr;</a>
+          <a href="#products" class="btn btn-outline btn-lg">Produkte ansehen</a>
+        </div>
+
+        <div class="hero-metrics">
+          <div class="metric-cell">
+            <div class="metric-label">Standort</div>
+            <div class="metric-value">Österreich, Europäische Union</div>
           </div>
+          <div class="metric-cell">
+            <div class="metric-label">Schwerpunkt</div>
+            <div class="metric-value">Multimodale Suche &amp; Local-First-KI</div>
+          </div>
+          <div class="metric-cell">
+            <div class="metric-label">Hauptprodukt</div>
+            <div class="metric-value">OmniFinder Desktop, API &amp; S3-Plugin</div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-          <h1 class="hero-title">
-            Die intelligente Suchmaschine
-            <span class="accent-text">für Bilder, Videos und Texte.</span>
-          </h1>
-
-          <p class="hero-subtitle">
-            Such einfach nach dem, was du brauchst, ohne vorher irgendwas zu sortieren. OmniFinder versteht den Inhalt deiner Fotos, Videos und Dokumente direkt. Mit der OmniFinder Desktop-App legst du direkt los oder bindest unsere API an. Deine Dateien bleiben dabei immer privat auf deinem eigenen Rechner.
+    <section id="products" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-tag">01 / Produkte</div>
+            <h2>Entwickelt für echte Datei- und Suchprobleme.</h2>
+          </div>
+          <p class="section-desc">
+            Jedes Produkt ist auf schnelle GPU-Inferenz, transparente Preise und konsequenten Schutz Ihrer Daten ausgelegt.
           </p>
-
-          <div class="hero-cta">
-            <a href="#desktop-app" class="btn btn-primary btn-lg">
-              <span>Desktop-App ansehen</span>
-              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                <path d="M3.5 8h9m0 0L9 4.5M12.5 8 9 11.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
-              </svg>
-            </a>
-            <a href="#how-it-works" class="btn btn-outline btn-lg">So läuft es ab</a>
-          </div>
-
-          <div class="hero-specs" aria-label="Wichtige Vorteile">
-            <div class="spec-item">
-              <span class="spec-dot"></span>
-              <span>Desktop-App inklusive</span>
-            </div>
-            <div class="spec-item">
-              <span class="spec-dot"></span>
-              <span>100 % privat</span>
-            </div>
-            <div class="spec-item">
-              <span class="spec-dot"></span>
-              <span>Ohne Sortieren</span>
-            </div>
-            <div class="spec-item">
-              <span class="spec-dot"></span>
-              <span>Eigene API</span>
-            </div>
-          </div>
         </div>
 
-        <!-- Borderless 3D Spinning ASCII Image Stage -->
-        <div class="carousel-stage" id="carousel-stage">
-          <canvas
-            id="ascii-carousel"
-            width="720"
-            height="560"
-            aria-label="Interaktives, rotierendes 3D-ASCII-Bild mit einer Foto-Darstellung vorne und komprimierten Suchdaten auf der Rückseite"
-          ></canvas>
-        </div>
-      </div>
-    </section>
-
-    <!-- Core Modalities Section -->
-    <section class="section section-tinted" id="modalities">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">WAS DU FINDEST</span>
-          <h2>Eine Suche für alles.</h2>
-          <p>Schluss mit endlosem Klicken durch Ordner. Egal ob Foto, Video oder PDF: Einfach eintippen, was du suchst.</p>
-        </div>
-
-        <div class="cards-grid">
-          <article class="feature-card spotlight-card reveal">
-            <div>
-              <div class="card-top">
-                <span class="card-index">01 &middot; FOTOS</span>
-                <span class="card-badge badge-blue">BILDINHALT</span>
-              </div>
-              <h3>Ohne Dateinamen zu kennen</h3>
-              <p>Du suchst ein bestimmtes Bild wie <code>IMG_4829.jpg</code>? Schreib einfach auf, was darauf zu sehen ist. Motive, Orte, Farben oder Gegenstände reichen völlig aus.</p>
+        <article class="flagship">
+          <div>
+            <div class="badge-live">
+              <span class="status-dot" aria-hidden="true"></span>
+              Flaggschiff-Produkt · Jetzt verfügbar
             </div>
-            <div class="card-footer-meta">
-              <span>JPG &middot; PNG &middot; WebP</span>
-              <span>Kein Sortieren</span>
-            </div>
-          </article>
-
-          <article class="feature-card spotlight-card reveal">
-            <div>
-              <div class="card-top">
-                <span class="card-index">02 &middot; VIDEOS</span>
-                <span class="card-badge badge-indigo">SZENEN</span>
-              </div>
-              <h3>Sofort an der richtigen Stelle</h3>
-              <p>Kein langes Vorspulen mehr. Such einfach nach dem, was in einem Clip wie <code>VID_0194.mp4</code> passiert, und spring direkt zur passenden Sekunde.</p>
-            </div>
-            <div class="card-footer-meta">
-              <span>MP4 &middot; MOV &middot; Clips</span>
-              <span>Sekundengenau</span>
-            </div>
-          </article>
-
-          <article class="feature-card spotlight-card reveal">
-            <div>
-              <div class="card-top">
-                <span class="card-index">03 &middot; TEXT</span>
-                <span class="card-badge badge-teal">DOKUMENTE</span>
-              </div>
-              <h3>Dokumente sicher wiederfinden</h3>
-              <p>Ob Rechnung, Vertrag oder kurze Notiz: Du findest jedes Dokument sowohl über genaue Begriffe als auch einfach über den Inhalt, alles an einem Ort.</p>
-            </div>
-            <div class="card-footer-meta">
-              <span>PDF &middot; Docs &middot; Notizen</span>
-              <span>Inhalt &amp; Stichwörter</span>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Privacy Architecture -->
-    <section class="section" id="privacy">
-      <div class="container">
-        <div class="privacy-layout">
-          <div class="privacy-copy reveal">
-            <span class="eyebrow">DATENSCHUTZ</span>
-            <h2>Deine Daten gehören dir. Punkt.</h2>
-            <p class="section-lead">
-              Bei anderen Anbietern musst du erst deine gesamte Festplatte in irgendeine Cloud hochladen. Bei uns bleiben alle Fotos, Videos und Dokumente genau dort, wo sie sind: sicher auf deinem eigenen Rechner.
+            <h3>OmniFinder</h3>
+            <p>
+              Durchsuchen Sie Ihre gesamte Sammlung aus Fotos, Videos, Screenshots, PDFs und Office-Dokumenten per natürlicher Sprache oder exakten Suchbegriffen. Ihre Originaldateien bleiben lokal auf Ihren Laufwerken — nur kompakte Suchindizes werden abgefragt.
             </p>
-
-            <div class="privacy-list">
-              <div class="privacy-item">
-                <div class="privacy-icon" aria-hidden="true">01</div>
-                <div>
-                  <h4>Keine Dateien in der Cloud</h4>
-                  <p>Deine Fotos, Videos und Dokumente bleiben auf deiner Festplatte oder im Firmennetzwerk und werden niemals hochgeladen.</p>
-                </div>
-              </div>
-              <div class="privacy-item">
-                <div class="privacy-icon" aria-hidden="true">02</div>
-                <div>
-                  <h4>Nur kompakte Suchdaten</h4>
-                  <p>Die App wertet deine Ordner direkt bei dir aus und überträgt nur winzige Suchinformationen an unsere API. Rückschlüsse auf Originaldateien gibt es nicht.</p>
-                </div>
-              </div>
-              <div class="privacy-item">
-                <div class="privacy-icon" aria-hidden="true">03</div>
-                <div>
-                  <h4>Kein eigener Server nötig</h4>
-                  <p>Wir kümmern uns im Hintergrund um die Suchmaschine. Du musst keine Hardware pflegen und bekommst trotzdem sofort Ergebnisse.</p>
-                </div>
-              </div>
+            <div class="pill-row">
+              <span class="pill">Windows Desktop-App</span>
+              <span class="pill">REST-Such-API</span>
+              <span class="pill">Visuell + Exakter Text</span>
+              <span class="pill">Kein Upload von Originalen</span>
+            </div>
+            <div class="flagship-actions">
+              <a href="omnifinder/index-de.html" class="btn btn-accent">Zu OmniFinder &rarr;</a>
+              <a href="omnifinder/pricing-de.html" class="btn btn-ghost-dark">Preise</a>
+              <a href="omnifinder/api-de.html" class="btn btn-ghost-dark">Entwickler-API</a>
             </div>
           </div>
+          <div class="flagship-media">
+            <img src="omnifinder/assets/desktop-app-screenshot.png" alt="OmniFinder Desktop-App Oberfläche" loading="lazy" />
+          </div>
+        </article>
 
-          <!-- Simple, Semi-Technical Visual Diagram -->
-          <div class="arch-diagram reveal" aria-label="Diagramm: Originaldateien bleiben auf deinem Rechner, nur komprimierte Suchdaten gehen an die API">
-            <div class="boundary-box">
-              <div class="boundary-header">
-                <span class="boundary-badge">DEIN RECHNER</span>
-                <span class="boundary-lock">DATEIEN BLEIBEN LOKAL</span>
-              </div>
-
-              <div class="arch-node">
-                <div class="node-label">DEINE FOTOS, VIDEOS &amp; DOKUMENTE</div>
-                <div class="node-sub">Bleiben unverändert in deinen Ordnern, ganz ohne Upload</div>
-              </div>
-
-              <div class="arch-arrow" aria-hidden="true">
-                <span>Lokal ausgewertet</span>
-              </div>
-
-              <div class="arch-node arch-node-highlight">
-                <div class="node-label">OMNIFINDER DESKTOP-APP</div>
-                <div class="node-sub">Erstellt direkt auf deinem Rechner kompakte Suchdaten für ausgewählte Ordner</div>
-              </div>
+        <div class="product-grid">
+          <article class="card">
+            <div>
+              <div class="card-meta">Cloud-Infrastruktur · Verfügbar</div>
+              <h3>OmniFinder AWS S3 + Lambda Plugin</h3>
+              <p>
+                Serverless Auto-Indexierung für Amazon-S3-Buckets. Sobald ein Bild, Video oder Dokument in S3 hochgeladen wird, erstellt AWS Lambda automatisch einen kompakten Suchindex und sendet ihn an Ihre private OmniFinder-Sammlung.
+              </p>
             </div>
+            <a href="omnifinder/api-de.html" class="card-link">Entwickler-Doku lesen &rarr;</a>
+          </article>
 
-            <div class="egress-wall" aria-hidden="true">
-              <span class="wall-line wall-line-blue"></span>
-              <span class="wall-badge wall-badge-blue">NUR KOMPRIMIERTE SUCHDATEN &middot; 0 ORIGINALDATEIEN</span>
-              <span class="wall-line wall-line-blue"></span>
+          <article class="card">
+            <div>
+              <div class="card-meta">Forschung &amp; Entwicklung · 2026</div>
+              <h3>Weitere Local-First-Werkzeuge</h3>
+              <p>
+                Wir erweitern das Portfolio von Neubauer Technologies kontinuierlich um fokussierte Werkzeuge für schnelle Medienindexierung, private Workspace-Automatisierung und souveräne europäische Cloud-APIs.
+              </p>
             </div>
+            <a href="#contact" class="card-link">Kontakt aufnehmen &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
 
-            <div class="cloud-box">
-              <div class="cloud-box-header">
-                <span class="node-label">OMNIFINDER API (VON UNS BETRIEBEN)</span>
-                <span class="cloud-status">SOFORT SUCHBEREIT</span>
-              </div>
-              <div class="node-sub">Liefert Suchergebnisse über alle Fotos, Videos und Dokumente in Millisekunden</div>
+    <section id="engineering" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-tag">02 / Prinzipien</div>
+            <h2>Klarer Fokus. Saubere Architektur.</h2>
+          </div>
+          <p class="section-desc">
+            Kein unnötiger SaaS-Ballast, kein intransparenter Datenhandel — sondern schnelle Software aus erster Hand.
+          </p>
+        </div>
+
+        <div class="principles-grid">
+          <div class="card">
+            <div>
+              <div class="principle-num">01</div>
+              <h3>Datenschutz durch Architektur</h3>
+              <p>
+                Wir bauen Systeme so, dass private Medien und vertrauliche Dokumente gar nicht erst auf fremden Servern gespeichert werden müssen. Sie behalten die volle Hoheit über Ihre Dateien.
+              </p>
+            </div>
+          </div>
+          <div class="card">
+            <div>
+              <div class="principle-num">02</div>
+              <h3>Hardwarenahe Geschwindigkeit</h3>
+              <p>
+                Von CUDA-beschleunigten OCR-Pipelines bis hin zu exakter Volltext- und Bildsuche optimieren wir direkt für moderne GPU-Hardware und Antwortzeiten unter einer Sekunde.
+              </p>
+            </div>
+          </div>
+          <div class="card">
+            <div>
+              <div class="principle-num">03</div>
+              <h3>Europäische Unabhängigkeit</h3>
+              <p>
+                Entwickelt und betrieben in Österreich mit fairen Preisen, direktem Entwickler-Support und ohne versteckte Datenverwertung.
+              </p>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- How It Works (Non-Technical 3 Steps) -->
-    <section class="section section-tinted" id="how-it-works">
+    <section id="contact" class="section" style="border-bottom: none;">
       <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">SO LÄUFT ES AB</span>
-          <h2>In drei Schritten bereit.</h2>
-          <p>Kurz installieren, Ordner wählen, fertig.</p>
-        </div>
-
-        <div class="steps-grid">
-          <div class="step-card reveal">
-            <span class="step-num">01</span>
-            <h3>Desktop-App installieren</h3>
-            <p>App herunterladen, öffnen und einfach die gewünschten Ordner auswählen. Ganz ohne komplizierte Einstellungen.</p>
-          </div>
-
-          <div class="step-card reveal">
-            <span class="step-num">02</span>
-            <h3>Lokale Einrichtung</h3>
-            <p>Die App liest deine Dateien lokal ein und sendet nur kompakte Suchdaten an unseren Server. Keine einzige Originaldatei verlässt deinen Rechner.</p>
-          </div>
-
-          <div class="step-card reveal">
-            <span class="step-num">03</span>
-            <h3>Suchen und finden</h3>
-            <p>Tipp direkt in der Desktop-App ein, was du brauchst, oder nutze unsere API in eigenen Programmen. Jeder Treffer öffnet sich mit einem Klick.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- OmniFinder Desktop App Showcase -->
-    <section class="section" id="desktop-app">
-      <div class="container">
-        <div class="desktop-header reveal">
-          <div class="desktop-header-copy">
-            <span class="eyebrow">OMNIFINDER DESKTOP-APP</span>
-            <h2>Aufmachen, suchen, finden.</h2>
-            <p class="section-lead">
-              Für den Alltag brauchst du weder Code noch IT-Abteilung. Die OmniFinder Desktop-App legt eine schlichte Suchleiste direkt auf deinen Computer, fertig eingerichtet in wenigen Klicks.
+        <div class="contact-band">
+          <div>
+            <div class="section-tag">03 / Kontakt</div>
+            <h2>Interesse an OmniFinder oder einer Integration?</h2>
+            <p>
+              Ob Sie OmniFinder für Ihren Desktop testen, unsere Such-API in Ihre Software einbinden oder S3-Buckets indexieren möchten — schreiben Sie uns direkt.
             </p>
           </div>
-          <div class="desktop-cta">
-            <a href="#access" class="btn btn-primary btn-lg">Desktop-App anfragen</a>
-            <a href="api-de.html" class="btn btn-outline btn-lg">Für Entwickler</a>
+          <div class="contact-actions">
+            <a href="omnifinder/index-de.html#access" class="btn btn-dark btn-lg">Zugang anfragen &rarr;</a>
+            <a href="mailto:contact@neubauertechnologies.eu" class="btn btn-outline btn-lg">contact@neubauertechnologies.eu</a>
           </div>
-        </div>
-
-        <!-- Full-Width Real Screenshot of the OmniFinder Desktop App -->
-        <div class="app-screenshot-frame reveal">
-          <div class="window-bar" aria-hidden="true">
-            <div class="win-left">
-              <svg width="14" height="14" viewBox="0 0 28 28" fill="none">
-                <rect x="2.5" y="2.5" width="23" height="23" rx="6" stroke="#0f172a" stroke-width="2" />
-                <circle cx="12.8" cy="12.8" r="4.6" stroke="#2563eb" stroke-width="2" />
-                <path d="M16.5 16.5L20.8 20.8" stroke="#0f172a" stroke-width="2" stroke-linecap="round" />
-              </svg>
-              <span class="win-title">OmniFinder</span>
-            </div>
-            <div class="win-controls">
-              <span class="win-ctrl" title="Minimieren">
-                <svg width="10" height="10" viewBox="0 0 10 10"><path d="M1 5h8" stroke="currentColor" stroke-width="1.1"/></svg>
-              </span>
-              <span class="win-ctrl" title="Maximieren">
-                <svg width="10" height="10" viewBox="0 0 10 10" fill="none"><rect x="1.5" y="1.5" width="7" height="7" rx="1" stroke="currentColor" stroke-width="1.1"/></svg>
-              </span>
-              <span class="win-ctrl win-close" title="Schließen">
-                <svg width="10" height="10" viewBox="0 0 10 10"><path d="M2 2l6 6M8 2L2 8" stroke="currentColor" stroke-width="1.15" stroke-linecap="round"/></svg>
-              </span>
-            </div>
-          </div>
-          <img
-            src="assets/desktop-app-screenshot.png?v=12"
-            alt="Screenshot der OmniFinder Desktop-App mit Suchergebnissen über Fotos, Videos und Dokumente"
-            class="app-screenshot-img"
-            loading="lazy"
-          />
-        </div>
-
-        <div class="desktop-features-strip reveal">
-          <div class="desktop-point">
-            <span class="point-check" aria-hidden="true">&#10003;</span>
-            <div>
-              <strong>Geführte Ordnereinrichtung</strong>
-              <p>App starten und gewünschte Ordner auswählen. Alles Weitere läuft von allein.</p>
-            </div>
-          </div>
-          <div class="desktop-point">
-            <span class="point-check" aria-hidden="true">&#10003;</span>
-            <div>
-              <strong>Eine Suchleiste für alles</strong>
-              <p>Nach Fotos, Videos oder Dokumenten filtern und Treffer direkt von der Festplatte öffnen.</p>
-            </div>
-          </div>
-          <div class="desktop-point">
-            <span class="point-check" aria-hidden="true">&#10003;</span>
-            <div>
-              <strong>Dieselbe API im Hintergrund</strong>
-              <p>Im Alltag direkt die Desktop-App nutzen und bei Bedarf eigene Tools über die API anbinden.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Access / Contact CTA -->
-    <section class="section cta-section" id="access">
-      <div class="container">
-        <div class="cta-box reveal">
-          <span class="eyebrow">LOSLEGEN</span>
-          <h2>Neugierig geworden?</h2>
-          <p id="cta-subtitle">Lass einfach deine E-Mail da. Wir schicken dir die Desktop-App und deinen persönlichen Zugang.</p>
-          <form class="cta-form" id="cta-form">
-            <input type="email" id="cta-email" placeholder="name@unternehmen.de" required aria-label="E-Mail-Adresse" />
-            <button type="submit" class="btn btn-primary btn-lg">Zugang anfragen</button>
-          </form>
-          <p class="form-feedback" id="form-feedback" aria-live="polite"></p>
         </div>
       </div>
     </section>
@@ -369,34 +202,14 @@
 
   <footer class="footer">
     <div class="container footer-inner">
-      <div class="footer-brand">
-        <span class="brand-stack">
-          <span class="brand-name">OmniFinder</span>
-          <span class="brand-sub">by Neubauer Technologies</span>
-        </span>
-        <span class="footer-sep">&middot;</span>
-        <span class="footer-note">Die private Suchmaschine für deine Dateien</span>
-      </div>
+      <div>&copy; 2026 Neubauer Technologies · Österreich</div>
       <div class="footer-links">
-        <a href="#modalities">Funktionen</a>
-        <a href="#privacy">Datenschutz</a>
-        <a href="#how-it-works">Ablauf</a>
-        <a href="#desktop-app">Desktop-App</a>
-        <a href="pricing-de.html">Preise</a>
-        <a href="api-de.html">Entwickler</a>
-      </div>
-      <div class="footer-right">
-        <div class="footer-lang" aria-label="Sprache">
-          <a href="index.html">English</a>
-          <span aria-hidden="true">/</span>
-          <a href="index-de.html" class="active">Deutsch</a>
-        </div>
-        <div class="footer-copy">&copy; 2026 Neubauer Technologies.</div>
+        <a href="omnifinder/index-de.html">OmniFinder</a>
+        <a href="omnifinder/pricing-de.html">Preise</a>
+        <a href="omnifinder/api-de.html">Entwickler</a>
+        <a href="index.html">English</a>
       </div>
     </div>
   </footer>
-
-  <script src="carousel.js?v=6"></script>
-  <script src="app.js?v=8"></script>
 </body>
 </html>
