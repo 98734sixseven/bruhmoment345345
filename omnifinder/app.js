@@ -484,9 +484,9 @@ const { results } = await res.json();`
     const ITEMS = isDe
       ? [
           {
-            prompt: 'Finde den Moment, in dem das Auto den Krankenwagen überholt.',
-            ts: '00:01:14',
-            html: 'Silberne Limousine schert links aus und <em>überholt den Krankenwagen</em>; 8-Frame-Treffer lokal bestätigt.',
+            prompt: 'Finde die Szene, in der Hände den Fokusring des Objektivs drehen.',
+            ts: '00:00:18',
+            html: 'Beide Hände greifen das mattschwarze Objektiv und <em>drehen den Fokusring</em> im Nachmittagslicht.',
           },
           {
             prompt: 'Wo haben wir über die Q3-Umsatzprognose gesprochen?',
@@ -501,9 +501,9 @@ const { results } = await res.json();`
         ]
       : [
           {
-            prompt: 'Find the moment the car overtakes the ambulance.',
-            ts: '00:01:14',
-            html: 'Silver sedan merges left and <em>overtakes the ambulance</em>; 8-frame temporal match verified locally.',
+            prompt: 'Find the shot where hands adjust the cinema lens focus ring.',
+            ts: '00:00:18',
+            html: 'Both hands grip the matte-black lens and <em>rotate the focus ring</em> under afternoon window light.',
           },
           {
             prompt: 'Where did we discuss the Q3 revenue forecast?',
