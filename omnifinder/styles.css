@@ -645,7 +645,7 @@ code, pre {
 
 .usecase-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 20px;
 }
 
@@ -701,7 +701,7 @@ code, pre {
   font-size: 1.02rem;
   line-height: 1.5;
   color: rgba(244, 244, 244, 0.86);
-  max-width: 28ch;
+  max-width: 42ch;
 }
 
 .usecase-bottom {

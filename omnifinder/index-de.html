@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>OmniFinder — Die private Memory-Plattform</title>
-  <meta name="description" content="Alles, was du filmst, sprichst und speicherst — verwandelt in Intelligenz für Menschen und KI-Agenten. Temporale Videomomente, Sprachgedächtnis und Dokumentensuche ohne Upload von Originaldateien." />
+  <title>OmniFinder — Durchsuche deine Medien nach ihrem Inhalt</title>
+  <meta name="description" content="Finde Bilder, Audio, Videos und Dokumente in natürlicher Sprache, ganz ohne manuelle Verschlagwortung. Mit der OmniFinder Desktop-App, Entwickler-API und Amazon-S3-Integration." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=21" />
+  <link rel="stylesheet" href="styles.css?v=22" />
 </head>
 <body>
 
@@ -31,11 +31,10 @@
     <div class="fnav-mega" id="fnav-mega">
       <div class="fnav-body">
         <div class="fnav-menu-col">
-          <a href="#who" class="fnav-link"><span>Kreativ &amp; Medien</span><span class="arrow">&rarr;</span></a>
-          <a href="#who" class="fnav-link"><span>KI-Agenten &amp; Robotik</span><span class="arrow">&rarr;</span></a>
-          <a href="#who" class="fnav-link"><span>Enterprise &amp; S3</span><span class="arrow">&rarr;</span></a>
+          <a href="#creative" class="fnav-link"><span>Kreativ &amp; Medien</span><span class="arrow">&rarr;</span></a>
+          <a href="#s3" class="fnav-link"><span>Amazon S3</span><span class="arrow">&rarr;</span></a>
           <div class="fnav-divider"></div>
-          <a href="#model" class="fnav-link"><span>Memory Console</span><span class="arrow">&rarr;</span></a>
+          <a href="#model" class="fnav-link"><span>Such-Demo</span><span class="arrow">&rarr;</span></a>
           <a href="#developers" class="fnav-link"><span>Desktop-Client</span><span class="arrow">&rarr;</span></a>
           <a href="pricing-de.html" class="fnav-link"><span>Preise</span><span class="arrow">&rarr;</span></a>
           <a href="api-de.html" class="fnav-link"><span>Entwickler-API</span><span class="arrow">&rarr;</span></a>
@@ -82,13 +81,13 @@
 
         <div class="hero-content">
           <div class="hero-left">
-            <h1 class="hero-title">Die private Memory-<br />Plattform</h1>
+            <h1 class="hero-title">Finde, was in deinen<br />Medien steckt.</h1>
             <p class="hero-subtitle">
-              Alles, was du filmst, sprichst und speicherst &mdash; verwandelt in Intelligenz, auf der Menschen und Agenten handeln.
+              Finde Bilder, Audio und Videos mit natürlichen Suchanfragen. Mach jahrelang gesammelte Medien durchsuchbar, ganz ohne manuelles Beschriften, Verschlagworten oder Sortieren.
             </p>
             <div class="hero-btn-row">
-              <a href="#access" class="btn btn-lg btn-primary">OmniFinder starten</a>
-              <a href="api-de.html" class="btn btn-lg btn-outline-inv">Entwickler-API</a>
+              <a href="#access" class="btn btn-lg btn-primary">Desktop-App erhalten</a>
+              <a href="api-de.html" class="btn btn-lg btn-outline-inv">API entdecken</a>
             </div>
           </div>
 
@@ -115,40 +114,29 @@
     <section class="sec-white" id="who">
       <div class="container">
         <div class="sec-head-center reveal">
-          <h2>Ruhende Daten werden zu lebendiger Intelligenz.</h2>
-          <p>Eine private Memory-Schicht für Medienarchive, autonome KI-Pipelines und Enterprise-S3-Buckets.</p>
+          <h2>Mach dein gesamtes Medienarchiv durchsuchbar.</h2>
+          <p>Von der persönlichen Mediensammlung bis zum Cloud-Speicher deines Unternehmens: Finde gesuchte Inhalte mit einer einfachen Beschreibung.</p>
         </div>
 
         <div class="usecase-grid">
-          <a href="#model" class="usecase-card reveal">
+          <a href="#developers" class="usecase-card reveal" id="creative">
             <div class="usecase-card-top">
-              <span class="usecase-tag">01 &middot; Verstehen</span>
-              <p class="usecase-hook">Finde die exakte 6-Sekunden-Szene oder gesprochene Aussage in Terabytes unbeschriftetem Material.</p>
+              <span class="usecase-tag">Für Kreative</span>
+              <p class="usecase-hook">Jedes Projekt hinterlässt Fotos, Videos und Tonaufnahmen. Finde die passende Szene, ein Zitat oder vergessene Aufnahmen in jahrelang gesammelten Dateien. Für Menschen, die fotografieren, filmen, gestalten und Inhalte produzieren.</p>
             </div>
             <div class="usecase-bottom">
-              <h3>Kreativ &amp; Medien</h3>
+              <h3>Finde Inspiration im eigenen Archiv.</h3>
               <span class="usecase-arrow">&nearr;</span>
             </div>
           </a>
 
-          <a href="api-de.html" class="usecase-card reveal">
+          <a href="api-de.html" class="usecase-card reveal" id="s3">
             <div class="usecase-card-top">
-              <span class="usecase-tag">02 &middot; Merken</span>
-              <p class="usecase-hook">Liefere Zeitstempel, Sprachtranskripte und visuelles Gedächtnis in Millisekunden an KI-Agenten und Maschinen.</p>
+              <span class="usecase-tag">Für Entwickler &amp; Unternehmen</span>
+              <p class="usecase-hook">Durchsuche Bilder, Videos und Dokumente in Amazon S3 nach ihrem Inhalt. Die AWS-Lambda-Integration indexiert neue Uploads automatisch. Mit der Such-API bindest du die Suche direkt in eigene Anwendungen und Abläufe ein.</p>
             </div>
             <div class="usecase-bottom">
-              <h3>KI-Agenten &amp; Robotik</h3>
-              <span class="usecase-arrow">&nearr;</span>
-            </div>
-          </a>
-
-          <a href="api-de.html" class="usecase-card reveal">
-            <div class="usecase-card-top">
-              <span class="usecase-tag">03 &middot; Handeln</span>
-              <p class="usecase-hook">Binde unser Serverless AWS-S3-Lambda-Plugin ein und indexiere jeden Upload, während Originale im Bucket bleiben.</p>
-            </div>
-            <div class="usecase-bottom">
-              <h3>Enterprise &amp; S3</h3>
+              <h3>Mach S3-Buckets zu durchsuchbaren Medienarchiven.</h3>
               <span class="usecase-arrow">&nearr;</span>
             </div>
           </a>
@@ -160,8 +148,8 @@
     <section class="sec-model" id="model">
       <div class="container">
         <div class="sec-head-center reveal">
-          <h2>Verstehen, Merken und <span class="hl-pink">Handeln</span> in Millisekunden.</h2>
-          <p>Klicke auf eine Modalität, um zu sehen, wie OmniFinder Videomomente, Sprache, Fotos und Dokumente abruft.</p>
+          <h2>Beschreibe, was du suchst. <span class="hl-pink">Finde es.</span></h2>
+          <p>Entdecke Beispielanfragen für Videomomente, gesprochene Sätze, unbeschriftete Fotos und Dokumente.</p>
         </div>
 
         <div class="memory-console reveal" id="memory-console">
@@ -217,7 +205,7 @@
 
             <div class="console-json-pane">
               <div class="json-pane-head">
-                <span>STRUKTURIERTE AGENT-ANTWORT</span>
+                <span>BEISPIEL-API-ANTWORT</span>
                 <span>POST /v1/collections/fleet/search</span>
               </div>
               <pre id="mc-json"></pre>
@@ -231,8 +219,8 @@
     <section class="sec-dev" id="developers">
       <div class="container">
         <div class="sec-head-center reveal">
-          <h2>Heute auf dem Desktop. Morgen in jedem Agenten.</h2>
-          <p>Starte in zwei Minuten mit dem Windows-Client oder binde dieselbe REST-API und das S3-Plugin direkt in deine Infrastruktur ein.</p>
+          <h2>Eine Suchmaschine. Zwei Möglichkeiten.</h2>
+          <p>Entdecke deine persönliche Mediensammlung mit der Windows-Desktop-App neu. Integriere die multimodale Suche mit der REST-API und der AWS-S3-Integration direkt in deine Produkte und Plattformen.</p>
           <div class="dev-links-bar">
             <a href="#access" class="dev-pill">Windows Desktop-App</a>
             <a href="api-de.html" class="dev-pill">REST-Such-API</a>
@@ -279,7 +267,7 @@
     <section class="sec-how" id="how">
       <div class="container">
         <div class="sec-head-center reveal">
-          <h2>Von ruhendem Speicher zu aktivem Gedächtnis in 3 Schritten.</h2>
+          <h2>Von unsortierten Dateien zum durchsuchbaren Archiv.</h2>
         </div>
 
         <div class="how-grid">
@@ -293,15 +281,15 @@
           <div class="how-card reveal">
             <span class="how-num">02</span>
             <div>
-              <h3>Multimodales Gedächtnis</h3>
-              <p>Temporale Videoclips, Sprache, Fotos und Texte werden lokal in kompakte Suchindizes überführt.</p>
+              <h3>Inhalte indexieren</h3>
+              <p>OmniFinder macht Videomomente, gesprochene Sätze, Fotos und Texte ohne manuelle Verschlagwortung durchsuchbar.</p>
             </div>
           </div>
           <div class="how-card reveal">
             <span class="how-num">03</span>
             <div>
-              <h3>Sofort handeln</h3>
-              <p>Öffne Dateien oder springe per Klick zur exakten Sekunde im Video — oder liefere JSON an KI-Agenten.</p>
+              <h3>Beschreiben und finden</h3>
+              <p>Suche in natürlicher Sprache, öffne passende Dateien, springe zu relevanten Videomomenten oder rufe Ergebnisse über die API ab.</p>
             </div>
           </div>
         </div>
@@ -356,8 +344,8 @@
     <section class="sec-cta" id="access">
       <div class="container">
         <div class="cta-inner reveal">
-          <h2>Gib deinem Speicher ein Gedächtnis.</h2>
-          <p>Hinterlasse deine E-Mail für die OmniFinder Desktop-App und deinen privaten API-Schlüssel.</p>
+          <h2>Entdecke neu, was du schon hast.</h2>
+          <p>Finde, entdecke und verwende deine Medien ganz einfach wieder. Hinterlasse deine E-Mail für die OmniFinder Desktop-App und deinen privaten API-Schlüssel.</p>
           <form class="cta-form" id="cta-form">
             <input type="email" id="cta-email" placeholder="du@firma.de" required aria-label="E-Mail-Adresse" />
             <button type="submit" class="btn btn-lg btn-primary">Zugang anfragen</button>
@@ -373,16 +361,15 @@
       <div class="footer-cols">
         <div class="footer-col">
           <span class="footer-col-title">Plattform</span>
-          <a href="#model">Memory Console</a>
+          <a href="#model">Such-Demo</a>
           <a href="#developers">Windows Desktop-App</a>
           <a href="api-de.html">REST-Such-API</a>
           <a href="api-de.html">AWS S3 + Lambda Plugin</a>
         </div>
         <div class="footer-col">
           <span class="footer-col-title">Einsatzbereiche</span>
-          <a href="#who">Kreativ &amp; Medien</a>
-          <a href="#who">KI-Agenten &amp; Robotik</a>
-          <a href="#who">Enterprise-Archive</a>
+          <a href="#creative">Kreativ &amp; Medien</a>
+          <a href="#s3">Amazon S3</a>
           <a href="#enterprise">Datenschutz-Architektur</a>
         </div>
         <div class="footer-col">
