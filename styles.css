@@ -439,6 +439,10 @@ a {
   margin-bottom: clamp(44px, 6vw, 72px);
 }
 
+.section-header:last-child {
+  margin-bottom: 0;
+}
+
 .section-header h2 {
   margin: 0;
   font-family: "Newsreader", Georgia, serif;
