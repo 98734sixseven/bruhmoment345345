@@ -573,6 +573,55 @@ a {
   gap: 12px;
 }
 
+/* Legal notice */
+.legal-page {
+  padding: clamp(64px, 8vw, 112px) 0;
+}
+
+.legal-page h1 {
+  margin: 0 0 16px;
+  font-family: "Newsreader", Georgia, serif;
+  font-weight: 400;
+  font-size: clamp(2.85rem, 6vw, 4.5rem);
+  line-height: 1.05;
+  letter-spacing: -0.035em;
+}
+
+.legal-intro {
+  margin: 0 0 44px;
+  color: var(--ink-2);
+}
+
+.legal-details {
+  margin: 0;
+  max-width: 760px;
+  border-top: 1px solid var(--line-strong);
+}
+
+.legal-details > div {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  gap: 20px;
+  padding: 22px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.legal-details dt {
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.legal-details dd {
+  margin: 0;
+  color: var(--ink-2);
+  overflow-wrap: anywhere;
+}
+
+.legal-details a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 /* =========================================================
    Footer
    ========================================================= */
@@ -619,6 +668,7 @@ a {
   .section-header,
   .suite-split,
   .ledger-row,
+  .legal-details > div,
   .closing-inner {
     grid-template-columns: 1fr;
   }
