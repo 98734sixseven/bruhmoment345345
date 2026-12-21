@@ -666,7 +666,7 @@ code, pre {
 
 .usecase-card:hover {
   transform: translateY(-3px);
-  box-shadow: inset 14px 14px 44px var(--pink-glow), inset -14px -14px 44px var(--lavender-glow);
+  box-shadow: inset 8px 8px 32px rgba(248, 221, 234, 0.12), inset -8px -8px 32px rgba(203, 190, 255, 0.10);
 }
 
 .usecase-card::before {
@@ -735,8 +735,8 @@ code, pre {
 }
 
 .usecase-card:hover .usecase-arrow {
-  background: #ffffff;
-  color: #171717;
+  background: rgba(255, 255, 255, 0.20);
+  color: #ffffff;
   transform: translate(2px, -2px);
 }
 
@@ -1134,7 +1134,7 @@ code, pre {
 
 .warm-card:hover {
   transform: translateY(-2px);
-  box-shadow: inset 10px 10px 32px var(--pink-glow), inset -10px -10px 32px var(--lavender-glow);
+  box-shadow: inset 6px 6px 24px rgba(248, 221, 234, 0.16), inset -6px -6px 24px rgba(203, 190, 255, 0.12);
 }
 
 .warm-card h3 {
