@@ -56,6 +56,10 @@ body {
   overflow-x: hidden;
 }
 
+button, input, select, textarea {
+  font-family: inherit;
+}
+
 a {
   color: inherit;
   text-decoration: none;
@@ -156,7 +160,6 @@ code, pre {
   display: inline-flex;
   align-items: center;
   gap: 9px;
-  font-family: "Space Grotesk", "Inter", sans-serif;
   font-weight: 700;
   font-size: 1rem;
   letter-spacing: -0.025em;
@@ -271,7 +274,6 @@ code, pre {
 }
 
 .fnav-new-pill {
-  font-family: "JetBrains Mono", monospace;
   font-size: 0.66rem;
   font-weight: 700;
   text-transform: uppercase;
@@ -284,7 +286,6 @@ code, pre {
 
 .fnav-feature h4 {
   margin: 10px 0 6px;
-  font-family: "Space Grotesk", sans-serif;
   font-size: 1.2rem;
   font-weight: 600;
   letter-spacing: -0.02em;
@@ -360,8 +361,7 @@ code, pre {
   align-items: center;
   justify-content: center;
   gap: 8px;
-  font-family: inherit;
-  font-weight: 500;
+  font-weight: 600;
   letter-spacing: -0.01em;
   border: 1px solid transparent;
   cursor: pointer;
@@ -506,11 +506,11 @@ code, pre {
 }
 
 .hero-title {
+  text-wrap: balance;
   margin: 0 0 18px;
-  font-family: "Space Grotesk", "Inter", sans-serif;
-  font-weight: 500;
-  font-size: clamp(2.85rem, 5.4vw, 4.75rem);
-  line-height: 1.0;
+  font-weight: 700;
+  font-size: clamp(2.4rem, 5.4vw, 4.75rem);
+  line-height: 1.06;
   letter-spacing: -0.04em;
   color: #ffffff;
 }
@@ -628,9 +628,9 @@ code, pre {
 }
 
 .sec-head-center h2 {
+  text-wrap: balance;
   margin: 0 0 16px;
-  font-family: "Space Grotesk", "Inter", sans-serif;
-  font-weight: 500;
+  font-weight: 600;
   font-size: clamp(2.1rem, 4vw, 3.3rem);
   line-height: 1.08;
   letter-spacing: -0.035em;
@@ -684,7 +684,7 @@ code, pre {
 
 .usecase-tag {
   display: inline-block;
-  font-family: "JetBrains Mono", monospace;
+  font-weight: 600;
   font-size: 0.7rem;
   text-transform: uppercase;
   letter-spacing: 0.08em;
@@ -717,9 +717,8 @@ code, pre {
 
 .usecase-bottom h3 {
   margin: 0;
-  font-family: "Space Grotesk", sans-serif;
   font-size: 1.7rem;
-  font-weight: 500;
+  font-weight: 600;
   letter-spacing: -0.03em;
 }
 
@@ -799,7 +798,6 @@ code, pre {
   background: rgba(255, 255, 255, 0.05);
   border: 1px solid rgba(255, 255, 255, 0.12);
   color: var(--fg-inv-muted);
-  font-family: inherit;
   font-size: 0.84rem;
   font-weight: 500;
   cursor: pointer;
@@ -818,7 +816,6 @@ code, pre {
 }
 
 .demo-query-tag {
-  font-family: "JetBrains Mono", monospace;
   font-size: 0.66rem;
   font-weight: 700;
   letter-spacing: 0.06em;
@@ -943,6 +940,7 @@ code, pre {
 }
 
 .console-json-pane pre {
+  overflow-wrap: anywhere;
   margin: 0;
   font-size: 0.8rem;
   line-height: 1.65;
@@ -1031,9 +1029,8 @@ code, pre {
 }
 
 .scale-num {
-  font-family: "Space Grotesk", sans-serif;
   font-size: clamp(2.4rem, 4vw, 3.6rem);
-  font-weight: 500;
+  font-weight: 600;
   letter-spacing: -0.04em;
   color: #ffffff;
   margin-bottom: 10px;
@@ -1092,9 +1089,8 @@ code, pre {
 
 .how-card h3 {
   margin: 0 0 8px;
-  font-family: "Space Grotesk", sans-serif;
   font-size: 1.35rem;
-  font-weight: 500;
+  font-weight: 600;
   letter-spacing: -0.02em;
 }
 
@@ -1139,7 +1135,6 @@ code, pre {
 
 .warm-card h3 {
   margin: 0;
-  font-family: "Space Grotesk", sans-serif;
   font-size: 1.25rem;
   font-weight: 600;
   letter-spacing: -0.02em;
@@ -1192,9 +1187,9 @@ code, pre {
 }
 
 .cta-inner h2 {
+  text-wrap: balance;
   margin: 0 0 16px;
-  font-family: "Space Grotesk", sans-serif;
-  font-weight: 500;
+  font-weight: 600;
   font-size: clamp(2.4rem, 4.8vw, 4rem);
   line-height: 1.04;
   letter-spacing: -0.04em;
@@ -1224,7 +1219,6 @@ code, pre {
   background: rgba(255, 255, 255, 0.08);
   border: 1px solid rgba(255, 255, 255, 0.22);
   color: #ffffff;
-  font-family: inherit;
   font-size: 0.94rem;
   outline: none;
 }
@@ -1266,7 +1260,7 @@ code, pre {
 }
 
 .footer-col-title {
-  font-family: "JetBrains Mono", monospace;
+  font-weight: 600;
   font-size: 0.7rem;
   text-transform: uppercase;
   letter-spacing: 0.1em;
@@ -1325,40 +1319,47 @@ code, pre {
 .nav-inner { height: 70px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
 .brand { display: inline-flex; align-items: center; gap: 10px; }
 .brand-stack { display: flex; flex-direction: column; line-height: 1.1; }
-.brand-name { font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 1rem; color: var(--fg); }
+.brand-name { font-weight: 700; font-size: 1rem; color: var(--fg); }
 .brand-sub { font-family: "JetBrains Mono", monospace; font-size: 0.64rem; color: var(--fg-muted); }
 .nav-links { display: flex; align-items: center; gap: 24px; font-size: 0.88rem; color: var(--fg-muted); }
 .nav-links a:hover { color: var(--fg); }
 .mobile-toggle { display: none; }
 .section { padding: 80px 0; }
 .section-tinted { background: var(--gray-50); }
-.eyebrow { display: inline-block; font-family: "JetBrains Mono", monospace; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--fg-muted); margin-bottom: 12px; }
+.eyebrow { display: inline-block; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--fg-muted); margin-bottom: 12px; }
 .pricing-toggle-wrap { display: flex; justify-content: center; margin-bottom: 36px; }
 .billing-switch { display: inline-flex; background: var(--gray-100); border: 1px solid var(--line); border-radius: 999px; padding: 4px; gap: 4px; }
 .billing-btn { padding: 8px 18px; border-radius: 999px; border: none; background: transparent; color: var(--fg-muted); font-weight: 600; cursor: pointer; }
 .billing-btn.active { background: var(--fg); color: #fff; }
-.billing-save { font-family: "JetBrains Mono", monospace; font-size: 0.68rem; color: #059669; margin-left: 6px; }
+.billing-save { font-size: 0.68rem; color: #059669; margin-left: 6px; }
 .billing-btn.active .billing-save { color: var(--pink-badge); }
 .pricing-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin-bottom: 24px; }
 .pricing-card { background: var(--white); border: 1px solid var(--line); border-radius: 24px; padding: 30px; display: flex; flex-direction: column; justify-content: space-between; }
 .pricing-card.featured { background: var(--fg); color: var(--fg-inv); border-color: var(--fg); }
 .pricing-card.featured .pricing-desc, .pricing-card.featured .pricing-features { color: var(--fg-inv-muted); }
-.pricing-badge { display: inline-block; font-family: "JetBrains Mono", monospace; font-size: 0.68rem; text-transform: uppercase; background: var(--pink-badge); color: var(--fg); padding: 3px 10px; border-radius: 999px; margin-bottom: 12px; font-weight: 700; }
-.pricing-tier { font-family: "Space Grotesk", sans-serif; font-size: 1.25rem; font-weight: 600; }
+.pricing-badge { display: inline-block; font-size: 0.68rem; text-transform: uppercase; background: var(--pink-badge); color: var(--fg); padding: 3px 10px; border-radius: 999px; margin-bottom: 12px; font-weight: 700; }
+.pricing-tier { font-size: 1.25rem; font-weight: 600; }
 .pricing-price-row { display: flex; align-items: baseline; gap: 6px; margin: 14px 0 8px; }
-.pricing-amount { font-family: "Space Grotesk", sans-serif; font-size: 2.6rem; font-weight: 700; letter-spacing: -0.03em; }
+.pricing-amount { font-size: 2.6rem; font-weight: 700; letter-spacing: -0.03em; }
 .pricing-unit { font-size: 0.88rem; opacity: 0.7; }
 .pricing-features { list-style: none; padding: 0; margin: 0 0 26px; display: flex; flex-direction: column; gap: 10px; font-size: 0.88rem; }
 .pricing-features li { display: flex; gap: 10px; }
 .pricing-check { color: #10b981; font-weight: 700; }
 .pricing-cta { width: 100%; height: 46px; border-radius: 12px; }
 .pricing-note { text-align: center; color: var(--fg-muted); font-size: 0.84rem; }
+.section-head h1, .section-head h2, .faq-item h3 {
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+
 .faq-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
 .faq-item { background: var(--white); border: 1px solid var(--line); border-radius: 20px; padding: 24px; }
 .api-console { background: #101114; color: #f4f4f4; border-radius: 24px; overflow: hidden; border: 1px solid rgba(0,0,0,0.14); }
 .api-toolbar { display: flex; justify-content: space-between; padding: 14px 20px; border-bottom: 1px solid rgba(255,255,255,0.1); flex-wrap: wrap; gap: 10px; }
 .api-tabs, .lang-switch { display: flex; gap: 6px; }
-.api-tab, .lang-btn { padding: 6px 12px; border-radius: 8px; border: none; background: transparent; color: #aaa; font-family: "JetBrains Mono", monospace; font-size: 0.76rem; cursor: pointer; }
+.api-tab, .lang-btn { padding: 6px 12px; border-radius: 8px; border: none; background: transparent; color: #aaa; font-size: 0.76rem; cursor: pointer; }
 .api-tab.active, .lang-btn.active { background: #fff; color: #171717; font-weight: 600; }
 .api-panes { display: grid; grid-template-columns: 1fr 1fr; }
 .code-pane { padding: 20px; border-right: 1px solid rgba(255,255,255,0.1); overflow-x: auto; }
@@ -1407,8 +1408,21 @@ code, pre {
   .fnav-feature {
     display: none;
   }
+  .console-visual, .console-json-pane {
+    min-width: 0;
+  }
   .console-visual {
     border-right: none;
     border-bottom: 1px solid rgba(255, 255, 255, 0.1);
   }
+}
+
+@media (max-width: 640px) {
+  .faq-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 370px) {
+  .fnav-bar { padding: 0 8px; gap: 6px; }
+  .fnav-brand { gap: 6px; font-size: 0.9rem; }
+  .fnav-cta { padding: 0 9px; font-size: 0.78rem; }
 }
